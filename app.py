@@ -4,6 +4,7 @@ Run:  streamlit run app.py
 """
 
 import json
+import re
 from pathlib import Path
 
 import streamlit as st
@@ -137,14 +138,43 @@ result = find_treatment(patient, weight=weight, kb=kb)
 screening = result["screening"]
 
 
-def short_reason(reasons):
-    """One readable sentence per decision, without rule codes."""
+BLOCKING_IDS = {"R03", "R06", "P_LOPERAMIDE_BOWEL"} | {
+    item["id"] for item in kb["condition_flags"] + kb["interactions"] if item["status"] == "excluded"}
+
+
+LABELS = {**SYMPTOMS, **ALLERGIES, **CONDITIONS, **MEDICINES}
+ID_PATTERN = re.compile(r"\b(" + "|".join(sorted(map(re.escape, LABELS), key=len, reverse=True)) + r")\b")
+
+
+def readable(text):
+    """Replace internal identifiers (e.g. allergic_rhinitis) by readable words, in one pass."""
+    return ID_PATTERN.sub(lambda m: LABELS[m.group(1)], text).replace("_", " ")
+
+
+def short_reason(reasons, main_only=False):
+    """One readable sentence per decision. main_only keeps only the reason that removed it."""
+    if main_only:
+        reasons = [r for r in reasons if r["rule_id"] in BLOCKING_IDS] or reasons
     seen, out = set(), []
     for r in reasons:
-        if r["reason"] not in seen:
-            seen.add(r["reason"])
-            out.append(r["reason"])
+        text = allergy_text(r) or readable(r["reason"])
+        if text not in seen:
+            seen.add(text)
+            out.append(text)
     return " / ".join(out)
+
+
+def allergy_text(r):
+    """For an allergy exclusion, name the allergy the patient actually reported."""
+    if r["rule_id"] != "R03" or not r.get("proof"):
+        return None
+    stack, allergens = [r["proof"]], []
+    while stack:
+        node = stack.pop()
+        if node["fact"][0] == "has_allergy":
+            allergens.append(ALLERGIES.get(node["fact"][2], node["fact"][2]))
+        stack.extend(node.get("premises", []))
+    return "Patient allergy: " + ", ".join(sorted(set(allergens))) if allergens else None
 
 
 # ---------- Emergency / review stop ----------
@@ -176,7 +206,7 @@ else:
     st.error("### ❌ No safe treatment found in the model\nPlease consult a doctor or pharmacist.")
 if screening["removed"]:
     st.info("**🛡️ Removed for this patient's safety:**\n\n"
-            + "\n".join(f"- **{m['name_en']}**: {short_reason(m['reasons'])}"
+            + "\n".join(f"- **{m['name_en']}**: {short_reason(m['reasons'], main_only=True)}"
                         for m in screening["removed"])
             + "\n\nOpen *Step 2* below to see the reasoning chain.")
 if result["uncovered_goals"]:
@@ -197,7 +227,7 @@ for s in patient["symptoms"]:
     for m in meds:
         state, item = status_of[m["id"]]
         rows.append({"Symptom": GOAL_LABEL(s), "Medicine": m["name_en"], "Decision": icons[state],
-                     "Why": short_reason(item["reasons"]) if state != "allowed" else "Passed all safety rules",
+                     "Why": short_reason(item["reasons"], main_only=(state == "removed")) if state != "allowed" else "Passed all safety rules",
                      "Chosen": "⭐ Yes" if m["id"] in plan else ""})
 st.dataframe(rows, hide_index=True, width="stretch")
 
@@ -217,7 +247,7 @@ with st.expander(f"Step 2. Safety rules: {len(screening['removed'])} removed, "
     if screening["removed"]:
         st.markdown("**❌ Removed (dangerous for this patient)**")
         for m in screening["removed"]:
-            st.markdown(f"- **{m['name_en']}**: {short_reason(m['reasons'])}")
+            st.markdown(f"- **{m['name_en']}**: {short_reason(m['reasons'], main_only=True)}")
             proof = next((r["proof"] for r in m["reasons"] if r.get("proof")), None)
             if proof:
                 if st.checkbox(f"Show the reasoning chain for {m['name_en']}", key=f"proof_{m['id']}"):
