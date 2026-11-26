@@ -75,10 +75,9 @@ if "age" not in st.session_state:
 # ---------------- Sidebar: patient input ----------------
 with st.sidebar:
     st.header("Patient")
-    choice = st.selectbox("Load an example", list(EXAMPLES), key="example")
-    if st.button("Load example", use_container_width=True):
-        load_example(choice)
-        st.rerun()
+    st.selectbox("Choose an example patient", list(EXAMPLES), key="example",
+                 on_change=lambda: load_example(st.session_state.example),
+                 help="Fills in the form below. You can then change any field.")
 
     st.number_input("Age", 0, 120, key="age")
     st.multiselect("Symptoms", list(SYMPTOMS), format_func=SYMPTOMS.get, key="symptoms")
@@ -117,98 +116,151 @@ for field in st.session_state.get("missing", []):   # keeps the "missing data" d
 
 # ---------------- Main page ----------------
 st.title("💊 MedLogic: Medicine Selection Assistant")
-st.caption("Symbolic AI: knowledge base + forward-chaining rules + Uniform-Cost Search. "
-           "**Educational simulation, not for real medical use.**")
+st.caption("Educational simulation with simplified data, not for real medical use.")
+
+with st.expander("ℹ️ How to use this app", expanded=False):
+    st.markdown(
+        "1. In the left panel, **load an example patient** or fill in the patient yourself.\n"
+        "2. The app then works in 3 steps:\n"
+        "    - **Emergency check**: dangerous signs stop everything.\n"
+        "    - **Safety rules**: each medicine is *allowed*, *removed* (dangerous for this "
+        "patient) or *needs a doctor's approval*.\n"
+        "    - **Search**: among the allowed medicines, the app finds the cheapest "
+        "combination that treats the symptoms.\n"
+        "3. Every decision comes with its reason.")
 
 if not patient["symptoms"]:
-    st.info("Select at least one symptom in the sidebar, or load an example patient.")
+    st.info("👈 Start by loading an example patient or selecting symptoms in the left panel.")
     st.stop()
 
 result = find_treatment(patient, weight=weight, kb=kb)
 screening = result["screening"]
 
-# Step 1: triage
-st.subheader("1. Triage")
+
+def short_reason(reasons):
+    """One readable sentence per decision, without rule codes."""
+    seen, out = set(), []
+    for r in reasons:
+        if r["reason"] not in seen:
+            seen.add(r["reason"])
+            out.append(r["reason"])
+    return " / ".join(out)
+
+
+# ---------- Emergency / review stop ----------
 if screening["status"] == "emergency":
-    st.error("🚨 " + screening.get("message", "Emergency."))
-    for f in screening["patient_findings"]:
-        st.write(f"- **{f['rule_id']}**: {f['reason']}")
+    EMERGENCY_TEXT = {e["id"]: e["reason"] for e in kb["emergency_rules"]}
+    st.error("## 🚨 Emergency: go to the emergency room now\n\n"
+             + "\n".join(f"- {EMERGENCY_TEXT.get(f['rule_id'], f['reason'])}"
+                          for f in screening["patient_findings"])
+             + "\n\nNo medicine is proposed: emergency signs are checked before anything else.")
     st.stop()
 if screening["status"] == "needs_review":
-    st.warning("⚠️ Automatic selection is paused: this patient needs review first.")
-    for f in screening["patient_findings"]:
-        st.write(f"- **{f['rule_id']}**: {f['reason']}")
+    st.warning("## ⚠️ A doctor must review this patient first\n\n"
+               + "\n".join(f"- {f['reason']}" for f in screening["patient_findings"])
+               + "\n\nThe app does not propose medicines automatically in this case.")
     st.stop()
-st.success("No red flag detected in the model. Screening can continue.")
 
+# ---------- Summary ----------
+status_of = {m["id"]: ("allowed", m) for m in screening["allowed"]}
+status_of.update({m["id"]: ("removed", m) for m in screening["removed"]})
+status_of.update({m["id"]: ("review", m) for m in screening["needs_review"]})
+plan = result.get("plan") or []
 
-def render_proof(node, depth=0):
-    """Print the chain of facts and rules that led to a decision."""
-    fact = " ".join(str(x) for x in node["fact"])
-    rule = f"  ← rule **{node['rule_id']}**" if node.get("rule_id") else "  (input / knowledge fact)"
-    st.markdown(f"{'&nbsp;' * 6 * depth}`{fact}`{rule}")
-    for premise in node.get("premises", []):
-        render_proof(premise, depth + 1)
+st.subheader("Result")
+if plan:
+    st.success("### ✅ Proposed treatment: " + " + ".join(NAME(d) for d in plan) + "\n\n"
+               + "\n".join(f"- **{NAME(d)}** treats {', '.join(GOAL_LABEL(g) for g in result['covers'][d])}"
+                           for d in plan))
+else:
+    st.error("### ❌ No safe treatment found in the model\nPlease consult a doctor or pharmacist.")
+if screening["removed"]:
+    st.info("**🛡️ Removed for this patient's safety:**\n\n"
+            + "\n".join(f"- **{m['name_en']}**: {short_reason(m['reasons'])}"
+                        for m in screening["removed"])
+            + "\n\nOpen *Step 2* below to see the reasoning chain.")
+if result["uncovered_goals"]:
+    st.warning("**Not treated automatically:** "
+               + ", ".join(GOAL_LABEL(g) for g in result["uncovered_goals"])
+               + ". See the table below for the reason.")
 
+# ---------- Per-symptom view ----------
+st.subheader("Symptom by symptom")
+st.caption("For each symptom: which medicines could treat it, and what the safety rules decided.")
+icons = {"allowed": "✅ Allowed", "removed": "❌ Removed", "review": "🔍 Needs doctor's approval"}
+rows = []
+for s in patient["symptoms"]:
+    meds = [m for m in kb["medicines"] if s in m["covers_goals"]]
+    if not meds:
+        rows.append({"Symptom": GOAL_LABEL(s), "Medicine": "-",
+                     "Decision": "No medicine for this symptom in the model", "Why": "", "Chosen": ""})
+    for m in meds:
+        state, item = status_of[m["id"]]
+        rows.append({"Symptom": GOAL_LABEL(s), "Medicine": m["name_en"], "Decision": icons[state],
+                     "Why": short_reason(item["reasons"]) if state != "allowed" else "Passed all safety rules",
+                     "Chosen": "⭐ Yes" if m["id"] in plan else ""})
+st.dataframe(rows, hide_index=True, width="stretch")
 
-# Step 2: rules
-st.subheader("2. Safety rules (forward chaining)")
-a, r, v = st.columns(3)
-a.metric("✅ Allowed", len(screening["allowed"]))
-r.metric("❌ Removed", len(screening["removed"]))
-v.metric("🔍 Needs review", len(screening["needs_review"]))
-tab_r, tab_v, tab_a = st.tabs(["Removed", "Needs review", "Allowed"])
-with tab_r:
-    if not screening["removed"]:
-        st.write("No medicine removed.")
-    for m in screening["removed"]:
-        with st.expander(f"❌ {m['name_en']}"):
-            for reason in m["reasons"]:
-                st.markdown(f"**{reason['rule_id']}**: {reason['reason']}")
-                if reason.get("proof"):
-                    st.caption("Proof chain:")
-                    render_proof(reason["proof"])
-with tab_v:
-    for m in screening["needs_review"]:
-        reasons = "; ".join(f"{x['rule_id']}: {x['reason']}" for x in m["reasons"])
-        st.markdown(f"- **{m['name_en']}**: {reasons}")
-with tab_a:
+# ---------- Step details ----------
+st.subheader("How the AI decided")
+
+with st.expander("Step 1. Emergency check"):
+    st.write("The app first looks for emergency signs (chest pain, severe breathlessness, "
+             "throat swelling, stroke signs). None was found, so it continues.")
+
+with st.expander(f"Step 2. Safety rules: {len(screening['removed'])} removed, "
+                 f"{len(screening['needs_review'])} need approval, {len(screening['allowed'])} allowed "
+                 f"(out of {len(kb['medicines'])} medicines)"):
+    st.write("Each medicine is checked against the patient's allergies, conditions and current "
+             "medicines with logic rules (forward chaining). A conclusion can trigger another rule, "
+             "which gives a chain of reasoning.")
+    if screening["removed"]:
+        st.markdown("**❌ Removed (dangerous for this patient)**")
+        for m in screening["removed"]:
+            st.markdown(f"- **{m['name_en']}**: {short_reason(m['reasons'])}")
+            proof = next((r["proof"] for r in m["reasons"] if r.get("proof")), None)
+            if proof:
+                if st.checkbox(f"Show the reasoning chain for {m['name_en']}", key=f"proof_{m['id']}"):
+                    render_chain = []
+
+                    def walk(node, depth):
+                        fact = " ".join(str(x) for x in node["fact"])
+                        rule = f"rule {node['rule_id']}" if node.get("rule_id") else "known fact"
+                        render_chain.append(f"{'    ' * depth}{fact}   ({rule})")
+                        for p in node.get("premises", []):
+                            walk(p, depth + 1)
+                    walk(proof, 0)
+                    st.code("\n".join(render_chain), language=None)
+                    st.caption("Read from the bottom up: known facts → rules → the final exclusion.")
+    st.markdown("**🔍 Need a doctor's approval** (not used automatically)")
+    st.write(", ".join(m["name_en"] for m in screening["needs_review"]) or "None")
+    st.markdown("**✅ Allowed**")
     st.write(", ".join(m["name_en"] for m in screening["allowed"]) or "None")
 
-# Step 3: search
-st.subheader("3. Best treatment (Uniform-Cost Search)")
-if result["uncovered_goals"]:
-    st.warning("No allowed medicine in the model treats: "
-               + ", ".join(GOAL_LABEL(g) for g in result["uncovered_goals"])
-               + ". Please consult a doctor for this symptom.")
-non_goals = [s for s in patient["symptoms"] if s not in kb["goals"]]
-if non_goals:
-    st.caption("Not a treatment target in this model: " + ", ".join(GOAL_LABEL(s) for s in non_goals))
-
-if result["status"] == "found_within_model":
-    st.success("**Proposed treatment: " + " + ".join(NAME(d) for d in result["plan"])
-               + f"**  (total cost: {result['cost']:g} teaching units, "
-               f"{result['expanded']} states expanded)")
-    st.table([{"Medicine": NAME(d),
-               "Treats": ", ".join(GOAL_LABEL(g) for g in result["covers"][d]),
-               "Price units": MED_BY_ID[d]["demo_cost_units"],
-               "Side-effect units": MED_BY_ID[d]["demo_burden_units"],
-               "Step cost": step_cost(MED_BY_ID[d], weight)} for d in result["plan"]])
-else:
-    st.error("No safe combination found in the model. Consult a doctor or pharmacist.")
-
-if result.get("trace"):
-    with st.expander("How UCS searched (states in the order they left the queue)"):
-        st.table([{"Step": t["step"],
-                   "State": " + ".join(NAME(d) for d in t["state"]) or "∅ (empty)",
-                   "Total cost": t["cost"],
-                   "Goals covered": ", ".join(GOAL_LABEL(g) for g in t["covered"]) or "-"}
-                  for t in result["trace"]])
-if result.get("rejected_combinations"):
-    with st.expander("Combinations rejected by the rules during the search"):
+with st.expander(f"Step 3. Search for the best treatment (Uniform-Cost Search): "
+                 f"{result.get('expanded', 0)} combinations explored"):
+    st.write("Each medicine has a cost = price + w × side effects (invented teaching units). "
+             "The search tries combinations of allowed medicines **from the cheapest to the most "
+             "expensive** and stops at the first one that treats all treatable symptoms, so the "
+             "answer is guaranteed to be the cheapest.")
+    if plan:
+        st.dataframe([{"Medicine": NAME(d),
+                       "Price": MED_BY_ID[d]["demo_cost_units"],
+                       "Side effects": MED_BY_ID[d]["demo_burden_units"],
+                       "Cost": f"{step_cost(MED_BY_ID[d], weight):g}"} for d in plan],
+                     hide_index=True)
+        st.write(f"**Total cost: {result['cost']:g}**")
+    if result.get("trace"):
+        st.markdown("**Order in which the search explored the combinations:**")
+        st.dataframe([{"Step": t["step"],
+                       "Combination": " + ".join(NAME(d) for d in t["state"]) or "(nothing yet)",
+                       "Total cost": f"{t['cost']:g}",
+                       "Symptoms treated": ", ".join(GOAL_LABEL(g) for g in t["covered"]) or "-"}
+                      for t in result["trace"]], hide_index=True, width="stretch")
+    if result.get("rejected_combinations"):
+        st.markdown("**Combinations refused by the rules during the search:**")
         for c in result["rejected_combinations"]:
-            st.markdown(f"- {' + '.join(NAME(d) for d in c['combination'])}: "
-                        f"{c['status']}: {'; '.join(c['reasons'])}")
+            st.markdown(f"- {' + '.join(NAME(d) for d in c['combination'])}: {'; '.join(c['reasons'])}")
 
 st.divider()
 st.caption(screening["notice"] + " " + screening["coverage_notice"]
