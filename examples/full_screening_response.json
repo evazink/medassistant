@@ -1,0 +1,754 @@
+{
+  "schema_version": "1.0",
+  "status": "screened",
+  "triage": "no_model_red_flag_detected",
+  "search_permitted": true,
+  "allowed": [
+    {
+      "id": "paracetamol",
+      "name_en": "Paracetamol",
+      "active_ingredients": [
+        "paracetamol"
+      ],
+      "class_id": "analgesic",
+      "route": "oral",
+      "covers_goals": [
+        "fever",
+        "headache",
+        "sore_throat",
+        "toothache"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 2,
+      "demo_burden_units": 1,
+      "source_ids": [
+        "med_paracetamol"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "eligible_within_model",
+      "reasons": []
+    },
+    {
+      "id": "ibuprofen",
+      "name_en": "Ibuprofen",
+      "active_ingredients": [
+        "ibuprofen"
+      ],
+      "class_id": "nsaid",
+      "route": "oral",
+      "covers_goals": [
+        "fever",
+        "headache",
+        "toothache",
+        "muscle_pain",
+        "period_pain"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "eligible_within_model",
+      "reasons": []
+    },
+    {
+      "id": "aspirin",
+      "name_en": "Aspirin (acetylsalicylic acid)",
+      "active_ingredients": [
+        "aspirin"
+      ],
+      "class_id": "nsaid",
+      "route": "oral_pain_relief_only",
+      "covers_goals": [
+        "headache"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 2,
+      "demo_burden_units": 4,
+      "source_ids": [
+        "med_aspirin"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled. This candidate means pain-relief use, not low-dose antiplatelet treatment.",
+      "status": "eligible_within_model",
+      "reasons": []
+    },
+    {
+      "id": "omeprazole",
+      "name_en": "Omeprazole",
+      "active_ingredients": [
+        "omeprazole"
+      ],
+      "class_id": "ppi",
+      "route": "oral",
+      "covers_goals": [
+        "heartburn"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 4,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_omeprazole"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "eligible_within_model",
+      "reasons": []
+    },
+    {
+      "id": "pantoprazole",
+      "name_en": "Pantoprazole",
+      "active_ingredients": [
+        "pantoprazole"
+      ],
+      "class_id": "ppi",
+      "route": "oral",
+      "covers_goals": [
+        "heartburn"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 5,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_pantoprazole"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "eligible_within_model",
+      "reasons": []
+    },
+    {
+      "id": "loperamide",
+      "name_en": "Loperamide",
+      "active_ingredients": [
+        "loperamide"
+      ],
+      "class_id": "antidiarrhoeal",
+      "route": "oral",
+      "covers_goals": [
+        "diarrhoea"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_loperamide"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "eligible_within_model",
+      "reasons": []
+    },
+    {
+      "id": "macrogol",
+      "name_en": "Macrogol",
+      "active_ingredients": [
+        "macrogol"
+      ],
+      "class_id": "osmotic_laxative",
+      "route": "oral",
+      "covers_goals": [
+        "constipation"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 5,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_macrogol"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled. Electrolytes vary by product; kidney/heart disease requires review.",
+      "status": "eligible_within_model",
+      "reasons": []
+    },
+    {
+      "id": "lactulose",
+      "name_en": "Lactulose",
+      "active_ingredients": [
+        "lactulose"
+      ],
+      "class_id": "osmotic_laxative",
+      "route": "oral",
+      "covers_goals": [
+        "constipation"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 4,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_lactulose"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "eligible_within_model",
+      "reasons": []
+    },
+    {
+      "id": "senna",
+      "name_en": "Senna",
+      "active_ingredients": [
+        "senna"
+      ],
+      "class_id": "stimulant_laxative",
+      "route": "oral",
+      "covers_goals": [
+        "constipation"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_senna"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "eligible_within_model",
+      "reasons": []
+    }
+  ],
+  "removed": [
+    {
+      "id": "amoxicillin",
+      "name_en": "Amoxicillin",
+      "active_ingredients": [
+        "amoxicillin"
+      ],
+      "class_id": "penicillin",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_antibiotic"
+      ],
+      "requires_any_confirmed_condition": [
+        "clinician_confirmed_bacterial_infection"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 5,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_amoxicillin"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "excluded",
+      "reasons": [
+        {
+          "rule_id": "R03",
+          "reason": "Recorded ingredient/class allergy: amoxicillin",
+          "source_ids": [
+            "med_amoxicillin"
+          ],
+          "proof": {
+            "fact": [
+              "excluded_allergy",
+              "patient",
+              "amoxicillin",
+              "amoxicillin"
+            ],
+            "rule_id": "R03",
+            "description": "Exclude a medicine containing the patient's recorded allergen.",
+            "premises": [
+              {
+                "fact": [
+                  "allergic_ingredient",
+                  "patient",
+                  "amoxicillin"
+                ],
+                "rule_id": "R02",
+                "description": "Resolve an explicitly recorded drug-class hypersensitivity.",
+                "premises": [
+                  {
+                    "fact": [
+                      "has_allergy",
+                      "patient",
+                      "penicillin"
+                    ],
+                    "rule_id": null,
+                    "source_ids": [],
+                    "premises": []
+                  },
+                  {
+                    "fact": [
+                      "allergy_class",
+                      "penicillin",
+                      "penicillin"
+                    ],
+                    "rule_id": null,
+                    "source_ids": [
+                      "amoxicillin_suitability"
+                    ],
+                    "premises": []
+                  },
+                  {
+                    "fact": [
+                      "in_class",
+                      "amoxicillin",
+                      "penicillin"
+                    ],
+                    "rule_id": null,
+                    "source_ids": [
+                      "med_amoxicillin"
+                    ],
+                    "premises": []
+                  },
+                  {
+                    "fact": [
+                      "contains",
+                      "amoxicillin",
+                      "amoxicillin"
+                    ],
+                    "rule_id": null,
+                    "source_ids": [
+                      "med_amoxicillin"
+                    ],
+                    "premises": []
+                  }
+                ]
+              },
+              {
+                "fact": [
+                  "contains",
+                  "amoxicillin",
+                  "amoxicillin"
+                ],
+                "rule_id": null,
+                "source_ids": [
+                  "med_amoxicillin"
+                ],
+                "premises": []
+              }
+            ]
+          }
+        },
+        {
+          "rule_id": "P_AUTHORIZATION",
+          "reason": "Clinician authorization for this candidate is required in the teaching model.",
+          "source_ids": []
+        },
+        {
+          "rule_id": "P_INDICATION",
+          "reason": "Required confirmed context is missing: clinician_confirmed_bacterial_infection",
+          "source_ids": []
+        }
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "id": "naproxen",
+      "name_en": "Naproxen",
+      "active_ingredients": [
+        "naproxen"
+      ],
+      "class_id": "nsaid",
+      "route": "oral",
+      "covers_goals": [
+        "muscle_pain",
+        "period_pain"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 4,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_AUTHORIZATION",
+          "reason": "Clinician authorization for this candidate is required in the teaching model.",
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "cetirizine",
+      "name_en": "Cetirizine",
+      "active_ingredients": [
+        "cetirizine"
+      ],
+      "class_id": "antihistamine",
+      "route": "oral",
+      "covers_goals": [
+        "sneezing",
+        "allergic_runny_nose",
+        "itchy_eyes",
+        "hives"
+      ],
+      "requires_any_confirmed_condition": [
+        "allergic_rhinitis",
+        "urticaria"
+      ],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_cetirizine"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_INDICATION",
+          "reason": "Required confirmed context is missing: allergic_rhinitis or urticaria",
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "loratadine",
+      "name_en": "Loratadine",
+      "active_ingredients": [
+        "loratadine"
+      ],
+      "class_id": "antihistamine",
+      "route": "oral",
+      "covers_goals": [
+        "sneezing",
+        "allergic_runny_nose",
+        "itchy_eyes",
+        "hives"
+      ],
+      "requires_any_confirmed_condition": [
+        "allergic_rhinitis",
+        "urticaria"
+      ],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 4,
+      "demo_burden_units": 1,
+      "source_ids": [
+        "med_loratadine"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_INDICATION",
+          "reason": "Required confirmed context is missing: allergic_rhinitis or urticaria",
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "fexofenadine",
+      "name_en": "Fexofenadine",
+      "active_ingredients": [
+        "fexofenadine"
+      ],
+      "class_id": "antihistamine",
+      "route": "oral",
+      "covers_goals": [
+        "sneezing",
+        "allergic_runny_nose",
+        "itchy_eyes",
+        "hives"
+      ],
+      "requires_any_confirmed_condition": [
+        "allergic_rhinitis",
+        "urticaria"
+      ],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 5,
+      "demo_burden_units": 1,
+      "source_ids": [
+        "med_fexofenadine"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_INDICATION",
+          "reason": "Required confirmed context is missing: allergic_rhinitis or urticaria",
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "bisacodyl",
+      "name_en": "Bisacodyl",
+      "active_ingredients": [
+        "bisacodyl"
+      ],
+      "class_id": "stimulant_laxative",
+      "route": "oral_tablet",
+      "covers_goals": [
+        "constipation"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_bisacodyl"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled. Earlier constipation treatments need assessment.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_TREATMENT_SEQUENCE",
+          "reason": "Prior constipation treatments and suitability require review.",
+          "source_ids": [
+            "med_bisacodyl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doxycycline",
+      "name_en": "Doxycycline",
+      "active_ingredients": [
+        "doxycycline"
+      ],
+      "class_id": "tetracycline",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_antibiotic"
+      ],
+      "requires_any_confirmed_condition": [
+        "clinician_confirmed_bacterial_infection"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 6,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_doxycycline"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_AUTHORIZATION",
+          "reason": "Clinician authorization for this candidate is required in the teaching model.",
+          "source_ids": []
+        },
+        {
+          "rule_id": "P_INDICATION",
+          "reason": "Required confirmed context is missing: clinician_confirmed_bacterial_infection",
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "clarithromycin",
+      "name_en": "Clarithromycin",
+      "active_ingredients": [
+        "clarithromycin"
+      ],
+      "class_id": "macrolide",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_antibiotic"
+      ],
+      "requires_any_confirmed_condition": [
+        "clinician_confirmed_bacterial_infection"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 7,
+      "demo_burden_units": 4,
+      "source_ids": [
+        "med_clarithromycin"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_AUTHORIZATION",
+          "reason": "Clinician authorization for this candidate is required in the teaching model.",
+          "source_ids": []
+        },
+        {
+          "rule_id": "P_INDICATION",
+          "reason": "Required confirmed context is missing: clinician_confirmed_bacterial_infection",
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "salbutamol",
+      "name_en": "Salbutamol",
+      "active_ingredients": [
+        "salbutamol"
+      ],
+      "class_id": "bronchodilator",
+      "route": "inhaled",
+      "covers_goals": [
+        "wheeze"
+      ],
+      "requires_any_confirmed_condition": [
+        "asthma"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 6,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_salbutamol"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_AUTHORIZATION",
+          "reason": "Clinician authorization for this candidate is required in the teaching model.",
+          "source_ids": []
+        },
+        {
+          "rule_id": "P_INDICATION",
+          "reason": "Required confirmed context is missing: asthma",
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "metformin",
+      "name_en": "Metformin",
+      "active_ingredients": [
+        "metformin"
+      ],
+      "class_id": "biguanide",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_glucose_control"
+      ],
+      "requires_any_confirmed_condition": [
+        "type_2_diabetes"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 5,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_metformin"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_AUTHORIZATION",
+          "reason": "Clinician authorization for this candidate is required in the teaching model.",
+          "source_ids": []
+        },
+        {
+          "rule_id": "P_INDICATION",
+          "reason": "Required confirmed context is missing: type_2_diabetes",
+          "source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "amlodipine",
+      "name_en": "Amlodipine",
+      "active_ingredients": [
+        "amlodipine"
+      ],
+      "class_id": "calcium_channel_blocker",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_bp_control"
+      ],
+      "requires_any_confirmed_condition": [
+        "hypertension"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 4,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_amlodipine"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled.",
+      "status": "needs_review",
+      "reasons": [
+        {
+          "rule_id": "P_AUTHORIZATION",
+          "reason": "Clinician authorization for this candidate is required in the teaching model.",
+          "source_ids": []
+        },
+        {
+          "rule_id": "P_INDICATION",
+          "reason": "Required confirmed context is missing: hypertension",
+          "source_ids": []
+        }
+      ]
+    }
+  ],
+  "patient_findings": [],
+  "trace": [
+    {
+      "fact": [
+        "allergic_ingredient",
+        "patient",
+        "amoxicillin"
+      ],
+      "rule_id": "R02",
+      "description": "Resolve an explicitly recorded drug-class hypersensitivity.",
+      "premises": [
+        [
+          "has_allergy",
+          "patient",
+          "penicillin"
+        ],
+        [
+          "allergy_class",
+          "penicillin",
+          "penicillin"
+        ],
+        [
+          "in_class",
+          "amoxicillin",
+          "penicillin"
+        ],
+        [
+          "contains",
+          "amoxicillin",
+          "amoxicillin"
+        ]
+      ]
+    },
+    {
+      "fact": [
+        "excluded_allergy",
+        "patient",
+        "amoxicillin",
+        "amoxicillin"
+      ],
+      "rule_id": "R03",
+      "description": "Exclude a medicine containing the patient's recorded allergen.",
+      "premises": [
+        [
+          "allergic_ingredient",
+          "patient",
+          "amoxicillin"
+        ],
+        [
+          "contains",
+          "amoxicillin",
+          "amoxicillin"
+        ]
+      ]
+    }
+  ],
+  "notice": "Adult educational simulation, not clinically validated prescribing software.",
+  "coverage_notice": "Selected cautions only. No dose, duration, excipient, lab or exhaustive interaction validation."
+}

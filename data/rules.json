@@ -1,0 +1,42 @@
+[
+  {
+    "id": "R01", "description": "Resolve an active-ingredient allergy through an explicit allergy mapping.",
+    "if": [["has_allergy", "?p", "?a"], ["allergy_ingredient", "?a", "?i"]],
+    "then": ["allergic_ingredient", "?p", "?i"]
+  },
+  {
+    "id": "R02", "description": "Resolve an explicitly recorded drug-class hypersensitivity.",
+    "if": [["has_allergy", "?p", "?a"], ["allergy_class", "?a", "?c"], ["in_class", "?d", "?c"], ["contains", "?d", "?i"]],
+    "then": ["allergic_ingredient", "?p", "?i"]
+  },
+  {
+    "id": "R03", "description": "Exclude a medicine containing the patient's recorded allergen.",
+    "if": [["allergic_ingredient", "?p", "?i"], ["contains", "?d", "?i"]],
+    "then": ["excluded_allergy", "?p", "?d", "?i"]
+  },
+  {
+    "id": "R04", "description": "Apply a source-linked condition flag.",
+    "if": [["has_condition", "?p", "?c"], ["condition_flag", "?d", "?c", "?status", "?id"]],
+    "then": ["condition_decision", "?p", "?d", "?status", "?id"]
+  },
+  {
+    "id": "R05", "description": "Check a candidate against every recorded current medicine.",
+    "if": [["takes", "?p", "?old"], ["pair_flag", "?new", "?old", "?status", "?id"]],
+    "then": ["interaction_decision", "?p", "?new", "?old", "?status", "?id"]
+  },
+  {
+    "id": "R06", "description": "Exclude an additional medicine with an already recorded active ingredient.",
+    "if": [["takes", "?p", "?old"], ["contains", "?old", "?i"], ["contains", "?new", "?i"]],
+    "then": ["duplicate_ingredient", "?p", "?new", "?old", "?i"]
+  },
+  {
+    "id": "R07", "description": "Require review after a recorded reaction to a PPI class member.",
+    "if": [["has_allergy", "?p", "?a"], ["allergy_review_class", "?a", "?c"], ["in_class", "?d", "?c"]],
+    "then": ["class_review", "?p", "?d", "?c"]
+  },
+  {
+    "id": "R08", "description": "An emergency symptom derives an emergency fact before medicine selection.",
+    "if": [["has_symptom", "?p", "?s"], ["emergency_symptom", "?s", "?rule"]],
+    "then": ["emergency", "?p", "?rule", "?s"]
+  }
+]

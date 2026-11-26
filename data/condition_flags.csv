@@ -1,0 +1,84 @@
+﻿id,medicine_id,condition_id,status,reason,source_ids,interpretation
+C001,ibuprofen,peptic_ulcer_or_history,excluded,Ulcer history: excluded from automatic selection in this model.,med_ibuprofen,Conservative teaching decision; source wording and clinical context may differ.
+C002,ibuprofen,kidney_disease,needs_review,This condition requires an individual NSAID assessment.,med_ibuprofen,Conservative teaching decision; source wording and clinical context may differ.
+C003,ibuprofen,liver_disease,needs_review,This condition requires an individual NSAID assessment.,med_ibuprofen,Conservative teaching decision; source wording and clinical context may differ.
+C004,ibuprofen,asthma,needs_review,This condition requires an individual NSAID assessment.,med_ibuprofen,Conservative teaching decision; source wording and clinical context may differ.
+C005,ibuprofen,bleeding_disorder,needs_review,This condition requires an individual NSAID assessment.,med_ibuprofen,Conservative teaching decision; source wording and clinical context may differ.
+C006,ibuprofen,heart_disease,needs_review,This condition requires an individual NSAID assessment.,med_ibuprofen,Conservative teaching decision; source wording and clinical context may differ.
+C007,naproxen,peptic_ulcer_or_history,excluded,Ulcer history: excluded from automatic selection in this model.,med_naproxen,Conservative teaching decision; source wording and clinical context may differ.
+C008,naproxen,kidney_disease,needs_review,This condition requires an individual NSAID assessment.,med_naproxen,Conservative teaching decision; source wording and clinical context may differ.
+C009,naproxen,liver_disease,needs_review,This condition requires an individual NSAID assessment.,med_naproxen,Conservative teaching decision; source wording and clinical context may differ.
+C010,naproxen,asthma,needs_review,This condition requires an individual NSAID assessment.,med_naproxen,Conservative teaching decision; source wording and clinical context may differ.
+C011,naproxen,bleeding_disorder,needs_review,This condition requires an individual NSAID assessment.,med_naproxen,Conservative teaching decision; source wording and clinical context may differ.
+C012,naproxen,heart_disease,needs_review,This condition requires an individual NSAID assessment.,med_naproxen,Conservative teaching decision; source wording and clinical context may differ.
+C013,aspirin,peptic_ulcer_or_history,excluded,Ulcer history: excluded from automatic selection in this model.,med_aspirin,Conservative teaching decision; source wording and clinical context may differ.
+C014,aspirin,kidney_disease,needs_review,This condition requires an individual NSAID assessment.,med_aspirin,Conservative teaching decision; source wording and clinical context may differ.
+C015,aspirin,liver_disease,needs_review,This condition requires an individual NSAID assessment.,med_aspirin,Conservative teaching decision; source wording and clinical context may differ.
+C016,aspirin,asthma,needs_review,This condition requires an individual NSAID assessment.,med_aspirin,Conservative teaching decision; source wording and clinical context may differ.
+C017,aspirin,bleeding_disorder,needs_review,This condition requires an individual NSAID assessment.,med_aspirin,Conservative teaching decision; source wording and clinical context may differ.
+C018,aspirin,heart_disease,needs_review,This condition requires an individual NSAID assessment.,med_aspirin,Conservative teaching decision; source wording and clinical context may differ.
+C019,paracetamol,kidney_disease,needs_review,Suitability and dosing need professional review.,med_paracetamol,Conservative teaching decision; source wording and clinical context may differ.
+C020,paracetamol,liver_disease,needs_review,Suitability and dosing need professional review.,med_paracetamol,Conservative teaching decision; source wording and clinical context may differ.
+C021,paracetamol,alcohol_dependence,needs_review,Suitability and dosing need professional review.,med_paracetamol,Conservative teaching decision; source wording and clinical context may differ.
+C022,cetirizine,kidney_disease,needs_review,Patient factor requires review before cetirizine selection.,cetirizine_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C023,cetirizine,epilepsy,needs_review,Patient factor requires review before cetirizine selection.,cetirizine_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C024,cetirizine,urinary_retention,needs_review,Patient factor requires review before cetirizine selection.,cetirizine_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C025,loratadine,severe_liver_failure,needs_review,Patient factor requires review before loratadine selection.,loratadine_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C026,loratadine,epilepsy,needs_review,Patient factor requires review before loratadine selection.,loratadine_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C027,fexofenadine,kidney_disease,needs_review,Patient factor requires review before fexofenadine selection.,fexofenadine_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C028,fexofenadine,liver_disease,needs_review,Patient factor requires review before fexofenadine selection.,fexofenadine_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C029,fexofenadine,heart_disease,needs_review,Patient factor requires review before fexofenadine selection.,fexofenadine_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C030,omeprazole,kidney_disease,needs_review,Patient factor requires review before omeprazole selection.,med_omeprazole,Conservative teaching decision; source wording and clinical context may differ.
+C031,omeprazole,liver_disease,needs_review,Patient factor requires review before omeprazole selection.,med_omeprazole,Conservative teaching decision; source wording and clinical context may differ.
+C032,omeprazole,osteoporosis,needs_review,Patient factor requires review before omeprazole selection.,med_omeprazole,Conservative teaching decision; source wording and clinical context may differ.
+C033,pantoprazole,liver_disease,needs_review,Patient factor requires review before pantoprazole selection.,pantoprazole_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C034,pantoprazole,low_b12,needs_review,Patient factor requires review before pantoprazole selection.,pantoprazole_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C035,loperamide,antibiotic_associated_severe_diarrhoea,excluded,This bowel history excludes automatic loperamide selection.,loperamide_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C036,loperamide,active_ulcerative_colitis,excluded,This bowel history excludes automatic loperamide selection.,loperamide_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C037,loperamide,bowel_obstruction,excluded,This bowel history excludes automatic loperamide selection.,loperamide_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C038,loperamide,liver_disease,needs_review,This history requires assessment before loperamide use.,loperamide_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C039,loperamide,diarrhoea_over_48h,needs_review,This history requires assessment before loperamide use.,loperamide_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C040,macrogol,kidney_disease,needs_review,Bowel condition or product electrolyte content needs review.,med_macrogol,Conservative teaching decision; source wording and clinical context may differ.
+C041,macrogol,heart_disease,needs_review,Bowel condition or product electrolyte content needs review.,med_macrogol,Conservative teaching decision; source wording and clinical context may differ.
+C042,macrogol,crohns_disease,needs_review,Bowel condition or product electrolyte content needs review.,med_macrogol,Conservative teaching decision; source wording and clinical context may differ.
+C043,macrogol,sodium_restriction,needs_review,Bowel condition or product electrolyte content needs review.,med_macrogol,Conservative teaching decision; source wording and clinical context may differ.
+C044,macrogol,potassium_restriction,needs_review,Bowel condition or product electrolyte content needs review.,med_macrogol,Conservative teaching decision; source wording and clinical context may differ.
+C045,lactulose,galactosaemia,excluded,Excluded from automatic laxative selection under this condition.,med_lactulose,Conservative teaching decision; source wording and clinical context may differ.
+C046,lactulose,bowel_obstruction,excluded,Excluded from automatic laxative selection under this condition.,med_lactulose,Conservative teaching decision; source wording and clinical context may differ.
+C047,lactulose,crohns_disease,needs_review,Bowel condition or formulation sugar content needs review.,med_lactulose,Conservative teaching decision; source wording and clinical context may differ.
+C048,lactulose,lactose_intolerance,needs_review,Bowel condition or formulation sugar content needs review.,med_lactulose,Conservative teaching decision; source wording and clinical context may differ.
+C049,senna,bowel_obstruction,excluded,Bowel obstruction excludes automatic laxative selection.,med_senna,Conservative teaching decision; source wording and clinical context may differ.
+C050,senna,kidney_disease,needs_review,This condition requires review before senna selection.,med_senna,Conservative teaching decision; source wording and clinical context may differ.
+C051,senna,heart_disease,needs_review,This condition requires review before senna selection.,med_senna,Conservative teaching decision; source wording and clinical context may differ.
+C052,senna,crohns_disease,needs_review,This condition requires review before senna selection.,med_senna,Conservative teaching decision; source wording and clinical context may differ.
+C053,bisacodyl,bowel_obstruction,excluded,Bowel obstruction excludes automatic laxative selection.,bisacodyl_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C054,bisacodyl,dehydration,needs_review,This condition requires review before bisacodyl selection.,bisacodyl_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C055,bisacodyl,crohns_disease,needs_review,This condition requires review before bisacodyl selection.,bisacodyl_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C056,bisacodyl,active_ulcerative_colitis,needs_review,This condition requires review before bisacodyl selection.,bisacodyl_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C057,amoxicillin,kidney_disease,needs_review,This history requires review before amoxicillin selection.,amoxicillin_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C058,amoxicillin,liver_disease,needs_review,This history requires review before amoxicillin selection.,amoxicillin_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C059,amoxicillin,glandular_fever,needs_review,This history requires review before amoxicillin selection.,amoxicillin_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C060,doxycycline,kidney_disease,needs_review,This history requires review before doxycycline selection.,med_doxycycline,Conservative teaching decision; source wording and clinical context may differ.
+C061,doxycycline,liver_disease,needs_review,This history requires review before doxycycline selection.,med_doxycycline,Conservative teaching decision; source wording and clinical context may differ.
+C062,doxycycline,lupus,needs_review,This history requires review before doxycycline selection.,med_doxycycline,Conservative teaching decision; source wording and clinical context may differ.
+C063,doxycycline,myasthenia_gravis,needs_review,This history requires review before doxycycline selection.,med_doxycycline,Conservative teaching decision; source wording and clinical context may differ.
+C064,doxycycline,alcohol_dependence,needs_review,This history requires review before doxycycline selection.,med_doxycycline,Conservative teaching decision; source wording and clinical context may differ.
+C065,clarithromycin,arrhythmia,needs_review,This history requires review before clarithromycin selection.,clarithromycin_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C066,clarithromycin,low_potassium,needs_review,This history requires review before clarithromycin selection.,clarithromycin_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C067,clarithromycin,low_magnesium,needs_review,This history requires review before clarithromycin selection.,clarithromycin_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C068,clarithromycin,myasthenia_gravis,needs_review,This history requires review before clarithromycin selection.,clarithromycin_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C069,clarithromycin,kidney_disease,needs_review,This history requires review before clarithromycin selection.,clarithromycin_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C070,clarithromycin,liver_disease,needs_review,This history requires review before clarithromycin selection.,clarithromycin_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C071,salbutamol,heart_disease,needs_review,This history requires review before salbutamol selection.,salbutamol_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C072,salbutamol,hyperthyroidism,needs_review,This history requires review before salbutamol selection.,salbutamol_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C073,salbutamol,low_potassium,needs_review,This history requires review before salbutamol selection.,salbutamol_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C074,salbutamol,type_2_diabetes,needs_review,This history requires review before salbutamol selection.,salbutamol_suitability,Conservative teaching decision; source wording and clinical context may differ.
+C075,metformin,kidney_disease,needs_review,This history requires review before metformin selection.,med_metformin,Conservative teaching decision; source wording and clinical context may differ.
+C076,metformin,liver_disease,needs_review,This history requires review before metformin selection.,med_metformin,Conservative teaching decision; source wording and clinical context may differ.
+C077,metformin,heart_failure,needs_review,This history requires review before metformin selection.,med_metformin,Conservative teaching decision; source wording and clinical context may differ.
+C078,metformin,severe_infection,needs_review,This history requires review before metformin selection.,med_metformin,Conservative teaching decision; source wording and clinical context may differ.
+C079,metformin,alcohol_dependence,needs_review,This history requires review before metformin selection.,med_metformin,Conservative teaching decision; source wording and clinical context may differ.
+C080,amlodipine,low_blood_pressure,needs_review,This history requires review before amlodipine selection.,med_amlodipine,Conservative teaching decision; source wording and clinical context may differ.
+C081,amlodipine,heart_failure,needs_review,This history requires review before amlodipine selection.,med_amlodipine,Conservative teaching decision; source wording and clinical context may differ.
+C082,amlodipine,recent_heart_attack,needs_review,This history requires review before amlodipine selection.,med_amlodipine,Conservative teaching decision; source wording and clinical context may differ.
+C083,amlodipine,heart_valve_disease,needs_review,This history requires review before amlodipine selection.,med_amlodipine,Conservative teaching decision; source wording and clinical context may differ.

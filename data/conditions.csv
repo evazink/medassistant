@@ -1,0 +1,14 @@
+﻿id,name_en,associated_symptoms,source_ids,note,diagnostic_rule
+common_cold,Common cold,runny_nose; sneezing; sore_throat; cough; fever,condition_common_cold,Supportive symptom relief only; antibiotics do not treat a viral cold.,False
+influenza,Influenza (flu),fever; headache; muscle_pain; cough; fatigue,condition_influenza,The prototype does not decide eligibility for antiviral treatment.,False
+allergic_rhinitis,Allergic rhinitis,sneezing; allergic_runny_nose; itchy_eyes,condition_allergic_rhinitis,Confirmed context for allergy-symptom goals.,False
+urticaria,Urticaria (hives),hives,condition_urticaria,Emergency red flags take priority over skin-symptom relief.,False
+gord,Gastro-oesophageal reflux disease (GORD),heartburn,condition_gord,Chest pain is assessed before a reflux candidate is considered.,False
+constipation,Constipation,constipation,condition_constipation,"A symptom/condition entry, not proof of a cause.",False
+acute_diarrhoea,Acute diarrhoea,diarrhoea; nausea; vomiting,condition_acute_diarrhoea,Hydration and evaluation are not represented by medicine coverage.,False
+migraine,Migraine,headache; nausea; light_sensitivity,condition_migraine,No migraine diagnosis is inferred from these symptoms.,False
+asthma,Asthma,wheeze; cough,condition_asthma,Salbutamol requires clinician authorization; it is not a complete asthma regimen.,False
+type_2_diabetes,Type 2 diabetes,thirst; frequent_urination; fatigue,condition_type_2_diabetes,Clinician-established diagnosis and medication authorization required.,False
+hypertension,Hypertension,,condition_hypertension,Often has no symptoms; symptoms do not establish this diagnosis.,False
+dental_abscess,Dental abscess,toothache; fever,condition_dental_abscess,Urgent dental assessment; medicine selection is paused.,False
+clinician_confirmed_bacterial_infection,Clinician-confirmed bacterial infection,,antibiotics,"Clinician-entered context, not a diagnosis inferred by this app.",False

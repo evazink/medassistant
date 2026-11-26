@@ -1,0 +1,16 @@
+{
+  "age": 30,
+  "symptoms": [
+    "fever"
+  ],
+  "allergies": [],
+  "conditions": [
+    "peptic_ulcer_or_history"
+  ],
+  "current_medicines": [],
+  "pregnant": false,
+  "breastfeeding": false,
+  "trying_to_conceive": false,
+  "red_flags_reviewed": true,
+  "clinician_approved_medicines": []
+}

@@ -1,0 +1,283 @@
+[
+  {
+    "case": "healthy_adult",
+    "status": "screened",
+    "triage": "no_model_red_flag_detected",
+    "allowed": [
+      "paracetamol",
+      "ibuprofen",
+      "aspirin",
+      "omeprazole",
+      "pantoprazole",
+      "loperamide",
+      "macrogol",
+      "lactulose",
+      "senna"
+    ],
+    "removed": [],
+    "needs_review": [
+      "naproxen",
+      "cetirizine",
+      "loratadine",
+      "fexofenadine",
+      "bisacodyl",
+      "amoxicillin",
+      "doxycycline",
+      "clarithromycin",
+      "salbutamol",
+      "metformin",
+      "amlodipine"
+    ]
+  },
+  {
+    "case": "penicillin_allergy",
+    "status": "screened",
+    "triage": "no_model_red_flag_detected",
+    "allowed": [
+      "paracetamol",
+      "ibuprofen",
+      "aspirin",
+      "omeprazole",
+      "pantoprazole",
+      "loperamide",
+      "macrogol",
+      "lactulose",
+      "senna"
+    ],
+    "removed": [
+      "amoxicillin"
+    ],
+    "needs_review": [
+      "naproxen",
+      "cetirizine",
+      "loratadine",
+      "fexofenadine",
+      "bisacodyl",
+      "doxycycline",
+      "clarithromycin",
+      "salbutamol",
+      "metformin",
+      "amlodipine"
+    ]
+  },
+  {
+    "case": "ulcer_history",
+    "status": "screened",
+    "triage": "no_model_red_flag_detected",
+    "allowed": [
+      "paracetamol",
+      "omeprazole",
+      "pantoprazole",
+      "loperamide",
+      "macrogol",
+      "lactulose",
+      "senna"
+    ],
+    "removed": [
+      "ibuprofen",
+      "naproxen",
+      "aspirin"
+    ],
+    "needs_review": [
+      "cetirizine",
+      "loratadine",
+      "fexofenadine",
+      "bisacodyl",
+      "amoxicillin",
+      "doxycycline",
+      "clarithromycin",
+      "salbutamol",
+      "metformin",
+      "amlodipine"
+    ]
+  },
+  {
+    "case": "current_nsaid",
+    "status": "screened",
+    "triage": "no_model_red_flag_detected",
+    "allowed": [
+      "paracetamol"
+    ],
+    "removed": [
+      "ibuprofen",
+      "naproxen",
+      "aspirin"
+    ],
+    "needs_review": [
+      "cetirizine",
+      "loratadine",
+      "fexofenadine",
+      "omeprazole",
+      "pantoprazole",
+      "loperamide",
+      "macrogol",
+      "lactulose",
+      "senna",
+      "bisacodyl",
+      "amoxicillin",
+      "doxycycline",
+      "clarithromycin",
+      "salbutamol",
+      "metformin",
+      "amlodipine"
+    ]
+  },
+  {
+    "case": "emergency",
+    "status": "emergency",
+    "triage": "emergency",
+    "allowed": [],
+    "removed": [],
+    "needs_review": []
+  },
+  {
+    "case": "no_solution",
+    "status": "screened",
+    "triage": "no_model_red_flag_detected",
+    "allowed": [
+      "omeprazole",
+      "pantoprazole",
+      "loperamide",
+      "macrogol",
+      "lactulose",
+      "senna"
+    ],
+    "removed": [
+      "paracetamol",
+      "ibuprofen",
+      "naproxen",
+      "aspirin"
+    ],
+    "needs_review": [
+      "cetirizine",
+      "loratadine",
+      "fexofenadine",
+      "bisacodyl",
+      "amoxicillin",
+      "doxycycline",
+      "clarithromycin",
+      "salbutamol",
+      "metformin",
+      "amlodipine"
+    ]
+  },
+  {
+    "case": "unknown_pair",
+    "status": "screened",
+    "triage": "no_model_red_flag_detected",
+    "allowed": [],
+    "removed": [
+      "omeprazole"
+    ],
+    "needs_review": [
+      "paracetamol",
+      "ibuprofen",
+      "naproxen",
+      "aspirin",
+      "cetirizine",
+      "loratadine",
+      "fexofenadine",
+      "pantoprazole",
+      "loperamide",
+      "macrogol",
+      "lactulose",
+      "senna",
+      "bisacodyl",
+      "amoxicillin",
+      "doxycycline",
+      "clarithromycin",
+      "salbutamol",
+      "metformin",
+      "amlodipine"
+    ]
+  },
+  {
+    "case": "allergy_and_fever",
+    "status": "screened",
+    "triage": "no_model_red_flag_detected",
+    "allowed": [
+      "paracetamol",
+      "ibuprofen",
+      "aspirin",
+      "cetirizine",
+      "loratadine",
+      "fexofenadine",
+      "omeprazole",
+      "pantoprazole",
+      "loperamide",
+      "macrogol",
+      "lactulose",
+      "senna"
+    ],
+    "removed": [],
+    "needs_review": [
+      "naproxen",
+      "bisacodyl",
+      "amoxicillin",
+      "doxycycline",
+      "clarithromycin",
+      "salbutamol",
+      "metformin",
+      "amlodipine"
+    ]
+  },
+  {
+    "case": "kidney_review",
+    "status": "screened",
+    "triage": "no_model_red_flag_detected",
+    "allowed": [
+      "pantoprazole",
+      "loperamide",
+      "lactulose"
+    ],
+    "removed": [],
+    "needs_review": [
+      "paracetamol",
+      "ibuprofen",
+      "naproxen",
+      "aspirin",
+      "cetirizine",
+      "loratadine",
+      "fexofenadine",
+      "omeprazole",
+      "macrogol",
+      "senna",
+      "bisacodyl",
+      "amoxicillin",
+      "doxycycline",
+      "clarithromycin",
+      "salbutamol",
+      "metformin",
+      "amlodipine"
+    ]
+  },
+  {
+    "case": "missing_patient_data",
+    "status": "needs_review",
+    "triage": "review_required",
+    "allowed": [],
+    "removed": [],
+    "needs_review": [
+      "paracetamol",
+      "ibuprofen",
+      "naproxen",
+      "aspirin",
+      "cetirizine",
+      "loratadine",
+      "fexofenadine",
+      "omeprazole",
+      "pantoprazole",
+      "loperamide",
+      "macrogol",
+      "lactulose",
+      "senna",
+      "bisacodyl",
+      "amoxicillin",
+      "doxycycline",
+      "clarithromycin",
+      "salbutamol",
+      "metformin",
+      "amlodipine"
+    ]
+  }
+]

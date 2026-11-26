@@ -1,0 +1,21 @@
+﻿id,name_en,active_ingredients,class_id,route,covers_goals,requires_clinician_authorization,demo_cost_units,demo_burden_units,source_url
+paracetamol,Paracetamol,paracetamol,analgesic,oral,fever; headache; sore_throat; toothache,False,2,1,https://www.nhs.uk/medicines/paracetamol-for-adults/
+ibuprofen,Ibuprofen,ibuprofen,nsaid,oral,fever; headache; toothache; muscle_pain; period_pain,False,3,3,https://www.nhs.uk/medicines/ibuprofen-for-adults/
+naproxen,Naproxen,naproxen,nsaid,oral,muscle_pain; period_pain,True,4,3,https://www.nhs.uk/medicines/naproxen/
+aspirin,Aspirin (acetylsalicylic acid),aspirin,nsaid,oral_pain_relief_only,headache,False,2,4,https://www.nhs.uk/medicines/aspirin/
+cetirizine,Cetirizine,cetirizine,antihistamine,oral,sneezing; allergic_runny_nose; itchy_eyes; hives,False,3,2,https://www.nhs.uk/medicines/cetirizine/
+loratadine,Loratadine,loratadine,antihistamine,oral,sneezing; allergic_runny_nose; itchy_eyes; hives,False,4,1,https://www.nhs.uk/medicines/loratadine/
+fexofenadine,Fexofenadine,fexofenadine,antihistamine,oral,sneezing; allergic_runny_nose; itchy_eyes; hives,False,5,1,https://www.nhs.uk/medicines/fexofenadine/
+omeprazole,Omeprazole,omeprazole,ppi,oral,heartburn,False,4,2,https://www.nhs.uk/medicines/omeprazole/
+pantoprazole,Pantoprazole,pantoprazole,ppi,oral,heartburn,False,5,2,https://www.nhs.uk/medicines/pantoprazole/about-pantoprazole/
+loperamide,Loperamide,loperamide,antidiarrhoeal,oral,diarrhoea,False,3,2,https://www.nhs.uk/medicines/loperamide/
+macrogol,Macrogol,macrogol,osmotic_laxative,oral,constipation,False,5,2,https://www.nhs.uk/medicines/macrogol/
+lactulose,Lactulose,lactulose,osmotic_laxative,oral,constipation,False,4,2,https://www.nhs.uk/medicines/lactulose/
+senna,Senna,senna,stimulant_laxative,oral,constipation,False,3,3,https://www.nhs.uk/medicines/senna/
+bisacodyl,Bisacodyl,bisacodyl,stimulant_laxative,oral_tablet,constipation,False,3,3,https://www.nhs.uk/medicines/bisacodyl/about-bisacodyl/
+amoxicillin,Amoxicillin,amoxicillin,penicillin,oral,clinician_selected_antibiotic,True,5,3,https://www.nhs.uk/medicines/amoxicillin/about-amoxicillin/
+doxycycline,Doxycycline,doxycycline,tetracycline,oral,clinician_selected_antibiotic,True,6,3,https://www.nhs.uk/medicines/doxycycline/
+clarithromycin,Clarithromycin,clarithromycin,macrolide,oral,clinician_selected_antibiotic,True,7,4,https://www.nhs.uk/medicines/clarithromycin/about-clarithromycin/
+salbutamol,Salbutamol,salbutamol,bronchodilator,inhaled,wheeze,True,6,3,https://www.nhs.uk/medicines/salbutamol-inhaler/about-salbutamol-inhalers/
+metformin,Metformin,metformin,biguanide,oral,clinician_selected_glucose_control,True,5,3,https://www.nhs.uk/medicines/metformin/
+amlodipine,Amlodipine,amlodipine,calcium_channel_blocker,oral,clinician_selected_bp_control,True,4,3,https://www.nhs.uk/medicines/amlodipine/

@@ -1,0 +1,2607 @@
+{
+  "metadata": {
+    "version": "1.1",
+    "language": "en",
+    "created_on": "2026-11-23",
+    "purpose": "Adult educational simulation, not clinically validated prescribing software.",
+    "population": "Adults >=18; pregnancy/breastfeeding/trying to conceive require review.",
+    "cost_basis": "Invented nonnegative teaching units; no currency or clinical risk interpretation.",
+    "clinical_coverage": "Selected cautions only. No dose, duration, excipient, lab or exhaustive interaction validation.",
+    "missing_interaction_policy": "needs_review",
+    "absence_of_rule_is_not_proof_of_safety": true
+  },
+  "medicines": [
+    {
+      "id": "paracetamol",
+      "name_en": "Paracetamol",
+      "active_ingredients": [
+        "paracetamol"
+      ],
+      "class_id": "analgesic",
+      "route": "oral",
+      "covers_goals": [
+        "fever",
+        "headache",
+        "sore_throat",
+        "toothache"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 2,
+      "demo_burden_units": 1,
+      "source_ids": [
+        "med_paracetamol"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "ibuprofen",
+      "name_en": "Ibuprofen",
+      "active_ingredients": [
+        "ibuprofen"
+      ],
+      "class_id": "nsaid",
+      "route": "oral",
+      "covers_goals": [
+        "fever",
+        "headache",
+        "toothache",
+        "muscle_pain",
+        "period_pain"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "naproxen",
+      "name_en": "Naproxen",
+      "active_ingredients": [
+        "naproxen"
+      ],
+      "class_id": "nsaid",
+      "route": "oral",
+      "covers_goals": [
+        "muscle_pain",
+        "period_pain"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 4,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "aspirin",
+      "name_en": "Aspirin (acetylsalicylic acid)",
+      "active_ingredients": [
+        "aspirin"
+      ],
+      "class_id": "nsaid",
+      "route": "oral_pain_relief_only",
+      "covers_goals": [
+        "headache"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 2,
+      "demo_burden_units": 4,
+      "source_ids": [
+        "med_aspirin"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled. This candidate means pain-relief use, not low-dose antiplatelet treatment."
+    },
+    {
+      "id": "cetirizine",
+      "name_en": "Cetirizine",
+      "active_ingredients": [
+        "cetirizine"
+      ],
+      "class_id": "antihistamine",
+      "route": "oral",
+      "covers_goals": [
+        "sneezing",
+        "allergic_runny_nose",
+        "itchy_eyes",
+        "hives"
+      ],
+      "requires_any_confirmed_condition": [
+        "allergic_rhinitis",
+        "urticaria"
+      ],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_cetirizine"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "loratadine",
+      "name_en": "Loratadine",
+      "active_ingredients": [
+        "loratadine"
+      ],
+      "class_id": "antihistamine",
+      "route": "oral",
+      "covers_goals": [
+        "sneezing",
+        "allergic_runny_nose",
+        "itchy_eyes",
+        "hives"
+      ],
+      "requires_any_confirmed_condition": [
+        "allergic_rhinitis",
+        "urticaria"
+      ],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 4,
+      "demo_burden_units": 1,
+      "source_ids": [
+        "med_loratadine"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "fexofenadine",
+      "name_en": "Fexofenadine",
+      "active_ingredients": [
+        "fexofenadine"
+      ],
+      "class_id": "antihistamine",
+      "route": "oral",
+      "covers_goals": [
+        "sneezing",
+        "allergic_runny_nose",
+        "itchy_eyes",
+        "hives"
+      ],
+      "requires_any_confirmed_condition": [
+        "allergic_rhinitis",
+        "urticaria"
+      ],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 5,
+      "demo_burden_units": 1,
+      "source_ids": [
+        "med_fexofenadine"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "omeprazole",
+      "name_en": "Omeprazole",
+      "active_ingredients": [
+        "omeprazole"
+      ],
+      "class_id": "ppi",
+      "route": "oral",
+      "covers_goals": [
+        "heartburn"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 4,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_omeprazole"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "pantoprazole",
+      "name_en": "Pantoprazole",
+      "active_ingredients": [
+        "pantoprazole"
+      ],
+      "class_id": "ppi",
+      "route": "oral",
+      "covers_goals": [
+        "heartburn"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 5,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_pantoprazole"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "loperamide",
+      "name_en": "Loperamide",
+      "active_ingredients": [
+        "loperamide"
+      ],
+      "class_id": "antidiarrhoeal",
+      "route": "oral",
+      "covers_goals": [
+        "diarrhoea"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_loperamide"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "macrogol",
+      "name_en": "Macrogol",
+      "active_ingredients": [
+        "macrogol"
+      ],
+      "class_id": "osmotic_laxative",
+      "route": "oral",
+      "covers_goals": [
+        "constipation"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 5,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_macrogol"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled. Electrolytes vary by product; kidney/heart disease requires review."
+    },
+    {
+      "id": "lactulose",
+      "name_en": "Lactulose",
+      "active_ingredients": [
+        "lactulose"
+      ],
+      "class_id": "osmotic_laxative",
+      "route": "oral",
+      "covers_goals": [
+        "constipation"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 4,
+      "demo_burden_units": 2,
+      "source_ids": [
+        "med_lactulose"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "senna",
+      "name_en": "Senna",
+      "active_ingredients": [
+        "senna"
+      ],
+      "class_id": "stimulant_laxative",
+      "route": "oral",
+      "covers_goals": [
+        "constipation"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_senna"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "bisacodyl",
+      "name_en": "Bisacodyl",
+      "active_ingredients": [
+        "bisacodyl"
+      ],
+      "class_id": "stimulant_laxative",
+      "route": "oral_tablet",
+      "covers_goals": [
+        "constipation"
+      ],
+      "requires_any_confirmed_condition": [],
+      "requires_clinician_authorization": false,
+      "demo_cost_units": 3,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_bisacodyl"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled. Earlier constipation treatments need assessment."
+    },
+    {
+      "id": "amoxicillin",
+      "name_en": "Amoxicillin",
+      "active_ingredients": [
+        "amoxicillin"
+      ],
+      "class_id": "penicillin",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_antibiotic"
+      ],
+      "requires_any_confirmed_condition": [
+        "clinician_confirmed_bacterial_infection"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 5,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_amoxicillin"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "doxycycline",
+      "name_en": "Doxycycline",
+      "active_ingredients": [
+        "doxycycline"
+      ],
+      "class_id": "tetracycline",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_antibiotic"
+      ],
+      "requires_any_confirmed_condition": [
+        "clinician_confirmed_bacterial_infection"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 6,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_doxycycline"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "clarithromycin",
+      "name_en": "Clarithromycin",
+      "active_ingredients": [
+        "clarithromycin"
+      ],
+      "class_id": "macrolide",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_antibiotic"
+      ],
+      "requires_any_confirmed_condition": [
+        "clinician_confirmed_bacterial_infection"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 7,
+      "demo_burden_units": 4,
+      "source_ids": [
+        "med_clarithromycin"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "salbutamol",
+      "name_en": "Salbutamol",
+      "active_ingredients": [
+        "salbutamol"
+      ],
+      "class_id": "bronchodilator",
+      "route": "inhaled",
+      "covers_goals": [
+        "wheeze"
+      ],
+      "requires_any_confirmed_condition": [
+        "asthma"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 6,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_salbutamol"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "metformin",
+      "name_en": "Metformin",
+      "active_ingredients": [
+        "metformin"
+      ],
+      "class_id": "biguanide",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_glucose_control"
+      ],
+      "requires_any_confirmed_condition": [
+        "type_2_diabetes"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 5,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_metformin"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    },
+    {
+      "id": "amlodipine",
+      "name_en": "Amlodipine",
+      "active_ingredients": [
+        "amlodipine"
+      ],
+      "class_id": "calcium_channel_blocker",
+      "route": "oral",
+      "covers_goals": [
+        "clinician_selected_bp_control"
+      ],
+      "requires_any_confirmed_condition": [
+        "hypertension"
+      ],
+      "requires_clinician_authorization": true,
+      "demo_cost_units": 4,
+      "demo_burden_units": 3,
+      "source_ids": [
+        "med_amlodipine"
+      ],
+      "dose": null,
+      "scope_note": "Generic ingredient record; product excipients and doses are not modelled."
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "fever",
+      "label_en": "Fever"
+    },
+    {
+      "id": "headache",
+      "label_en": "Headache"
+    },
+    {
+      "id": "sore_throat",
+      "label_en": "Sore throat"
+    },
+    {
+      "id": "toothache",
+      "label_en": "Toothache"
+    },
+    {
+      "id": "muscle_pain",
+      "label_en": "Muscle pain"
+    },
+    {
+      "id": "period_pain",
+      "label_en": "Period pain"
+    },
+    {
+      "id": "cough",
+      "label_en": "Cough"
+    },
+    {
+      "id": "runny_nose",
+      "label_en": "Runny nose of unconfirmed cause"
+    },
+    {
+      "id": "sneezing",
+      "label_en": "Sneezing"
+    },
+    {
+      "id": "allergic_runny_nose",
+      "label_en": "Allergic runny nose"
+    },
+    {
+      "id": "itchy_eyes",
+      "label_en": "Itchy eyes"
+    },
+    {
+      "id": "hives",
+      "label_en": "Urticaria (hives)"
+    },
+    {
+      "id": "heartburn",
+      "label_en": "Heartburn"
+    },
+    {
+      "id": "constipation",
+      "label_en": "Constipation"
+    },
+    {
+      "id": "diarrhoea",
+      "label_en": "Diarrhoea"
+    },
+    {
+      "id": "wheeze",
+      "label_en": "Wheeze"
+    },
+    {
+      "id": "nausea",
+      "label_en": "Nausea"
+    },
+    {
+      "id": "vomiting",
+      "label_en": "Vomiting"
+    },
+    {
+      "id": "fatigue",
+      "label_en": "Fatigue"
+    },
+    {
+      "id": "thirst",
+      "label_en": "Thirst"
+    },
+    {
+      "id": "frequent_urination",
+      "label_en": "Frequent urination"
+    },
+    {
+      "id": "light_sensitivity",
+      "label_en": "Light sensitivity"
+    },
+    {
+      "id": "blood_in_stool",
+      "label_en": "Blood in stool"
+    },
+    {
+      "id": "abdominal_swelling",
+      "label_en": "Abdominal swelling"
+    },
+    {
+      "id": "chest_pain",
+      "label_en": "Chest pain"
+    },
+    {
+      "id": "sudden_persistent_chest_pain",
+      "label_en": "Sudden persistent chest pain"
+    },
+    {
+      "id": "severe_breathlessness",
+      "label_en": "Severe breathlessness"
+    },
+    {
+      "id": "sudden_throat_tongue_swelling",
+      "label_en": "Sudden throat or tongue swelling"
+    },
+    {
+      "id": "sudden_face_droop",
+      "label_en": "Sudden facial droop"
+    },
+    {
+      "id": "sudden_arm_weakness",
+      "label_en": "Sudden arm weakness"
+    },
+    {
+      "id": "sudden_speech_problem",
+      "label_en": "Sudden speech difficulty"
+    }
+  ],
+  "conditions": [
+    {
+      "id": "common_cold",
+      "name_en": "Common cold",
+      "associated_symptoms": [
+        "runny_nose",
+        "sneezing",
+        "sore_throat",
+        "cough",
+        "fever"
+      ],
+      "source_ids": [
+        "condition_common_cold"
+      ],
+      "note": "Supportive symptom relief only; antibiotics do not treat a viral cold.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "influenza",
+      "name_en": "Influenza (flu)",
+      "associated_symptoms": [
+        "fever",
+        "headache",
+        "muscle_pain",
+        "cough",
+        "fatigue"
+      ],
+      "source_ids": [
+        "condition_influenza"
+      ],
+      "note": "The prototype does not decide eligibility for antiviral treatment.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "allergic_rhinitis",
+      "name_en": "Allergic rhinitis",
+      "associated_symptoms": [
+        "sneezing",
+        "allergic_runny_nose",
+        "itchy_eyes"
+      ],
+      "source_ids": [
+        "condition_allergic_rhinitis"
+      ],
+      "note": "Confirmed context for allergy-symptom goals.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "urticaria",
+      "name_en": "Urticaria (hives)",
+      "associated_symptoms": [
+        "hives"
+      ],
+      "source_ids": [
+        "condition_urticaria"
+      ],
+      "note": "Emergency red flags take priority over skin-symptom relief.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "gord",
+      "name_en": "Gastro-oesophageal reflux disease (GORD)",
+      "associated_symptoms": [
+        "heartburn"
+      ],
+      "source_ids": [
+        "condition_gord"
+      ],
+      "note": "Chest pain is assessed before a reflux candidate is considered.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "constipation",
+      "name_en": "Constipation",
+      "associated_symptoms": [
+        "constipation"
+      ],
+      "source_ids": [
+        "condition_constipation"
+      ],
+      "note": "A symptom/condition entry, not proof of a cause.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "acute_diarrhoea",
+      "name_en": "Acute diarrhoea",
+      "associated_symptoms": [
+        "diarrhoea",
+        "nausea",
+        "vomiting"
+      ],
+      "source_ids": [
+        "condition_acute_diarrhoea"
+      ],
+      "note": "Hydration and evaluation are not represented by medicine coverage.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "migraine",
+      "name_en": "Migraine",
+      "associated_symptoms": [
+        "headache",
+        "nausea",
+        "light_sensitivity"
+      ],
+      "source_ids": [
+        "condition_migraine"
+      ],
+      "note": "No migraine diagnosis is inferred from these symptoms.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "asthma",
+      "name_en": "Asthma",
+      "associated_symptoms": [
+        "wheeze",
+        "cough"
+      ],
+      "source_ids": [
+        "condition_asthma"
+      ],
+      "note": "Salbutamol requires clinician authorization; it is not a complete asthma regimen.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "type_2_diabetes",
+      "name_en": "Type 2 diabetes",
+      "associated_symptoms": [
+        "thirst",
+        "frequent_urination",
+        "fatigue"
+      ],
+      "source_ids": [
+        "condition_type_2_diabetes"
+      ],
+      "note": "Clinician-established diagnosis and medication authorization required.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "hypertension",
+      "name_en": "Hypertension",
+      "associated_symptoms": [],
+      "source_ids": [
+        "condition_hypertension"
+      ],
+      "note": "Often has no symptoms; symptoms do not establish this diagnosis.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "dental_abscess",
+      "name_en": "Dental abscess",
+      "associated_symptoms": [
+        "toothache",
+        "fever"
+      ],
+      "source_ids": [
+        "condition_dental_abscess"
+      ],
+      "note": "Urgent dental assessment; medicine selection is paused.",
+      "diagnostic_rule": false
+    },
+    {
+      "id": "clinician_confirmed_bacterial_infection",
+      "name_en": "Clinician-confirmed bacterial infection",
+      "associated_symptoms": [],
+      "source_ids": [
+        "antibiotics"
+      ],
+      "note": "Clinician-entered context, not a diagnosis inferred by this app.",
+      "diagnostic_rule": false
+    }
+  ],
+  "risk_factors": [
+    "active_ulcerative_colitis",
+    "alcohol_dependence",
+    "antibiotic_associated_severe_diarrhoea",
+    "arrhythmia",
+    "asthma",
+    "bleeding_disorder",
+    "bowel_obstruction",
+    "crohns_disease",
+    "dehydration",
+    "diarrhoea_over_48h",
+    "epilepsy",
+    "galactosaemia",
+    "glandular_fever",
+    "heart_disease",
+    "heart_failure",
+    "heart_valve_disease",
+    "hyperthyroidism",
+    "kidney_disease",
+    "lactose_intolerance",
+    "liver_disease",
+    "low_b12",
+    "low_blood_pressure",
+    "low_magnesium",
+    "low_potassium",
+    "lupus",
+    "myasthenia_gravis",
+    "osteoporosis",
+    "peptic_ulcer_or_history",
+    "potassium_restriction",
+    "recent_heart_attack",
+    "severe_infection",
+    "severe_liver_failure",
+    "sodium_restriction",
+    "type_2_diabetes",
+    "urinary_retention"
+  ],
+  "allergies": [
+    {
+      "id": "paracetamol",
+      "type": "active_ingredient",
+      "ingredient_id": "paracetamol",
+      "label_en": "Paracetamol"
+    },
+    {
+      "id": "ibuprofen",
+      "type": "active_ingredient",
+      "ingredient_id": "ibuprofen",
+      "label_en": "Ibuprofen"
+    },
+    {
+      "id": "naproxen",
+      "type": "active_ingredient",
+      "ingredient_id": "naproxen",
+      "label_en": "Naproxen"
+    },
+    {
+      "id": "aspirin",
+      "type": "active_ingredient",
+      "ingredient_id": "aspirin",
+      "label_en": "Aspirin (acetylsalicylic acid)"
+    },
+    {
+      "id": "cetirizine",
+      "type": "active_ingredient",
+      "ingredient_id": "cetirizine",
+      "label_en": "Cetirizine"
+    },
+    {
+      "id": "loratadine",
+      "type": "active_ingredient",
+      "ingredient_id": "loratadine",
+      "label_en": "Loratadine"
+    },
+    {
+      "id": "fexofenadine",
+      "type": "active_ingredient",
+      "ingredient_id": "fexofenadine",
+      "label_en": "Fexofenadine"
+    },
+    {
+      "id": "omeprazole",
+      "type": "active_ingredient",
+      "ingredient_id": "omeprazole",
+      "label_en": "Omeprazole"
+    },
+    {
+      "id": "pantoprazole",
+      "type": "active_ingredient",
+      "ingredient_id": "pantoprazole",
+      "label_en": "Pantoprazole"
+    },
+    {
+      "id": "loperamide",
+      "type": "active_ingredient",
+      "ingredient_id": "loperamide",
+      "label_en": "Loperamide"
+    },
+    {
+      "id": "macrogol",
+      "type": "active_ingredient",
+      "ingredient_id": "macrogol",
+      "label_en": "Macrogol"
+    },
+    {
+      "id": "lactulose",
+      "type": "active_ingredient",
+      "ingredient_id": "lactulose",
+      "label_en": "Lactulose"
+    },
+    {
+      "id": "senna",
+      "type": "active_ingredient",
+      "ingredient_id": "senna",
+      "label_en": "Senna"
+    },
+    {
+      "id": "bisacodyl",
+      "type": "active_ingredient",
+      "ingredient_id": "bisacodyl",
+      "label_en": "Bisacodyl"
+    },
+    {
+      "id": "amoxicillin",
+      "type": "active_ingredient",
+      "ingredient_id": "amoxicillin",
+      "label_en": "Amoxicillin"
+    },
+    {
+      "id": "doxycycline",
+      "type": "active_ingredient",
+      "ingredient_id": "doxycycline",
+      "label_en": "Doxycycline"
+    },
+    {
+      "id": "clarithromycin",
+      "type": "active_ingredient",
+      "ingredient_id": "clarithromycin",
+      "label_en": "Clarithromycin"
+    },
+    {
+      "id": "salbutamol",
+      "type": "active_ingredient",
+      "ingredient_id": "salbutamol",
+      "label_en": "Salbutamol"
+    },
+    {
+      "id": "metformin",
+      "type": "active_ingredient",
+      "ingredient_id": "metformin",
+      "label_en": "Metformin"
+    },
+    {
+      "id": "amlodipine",
+      "type": "active_ingredient",
+      "ingredient_id": "amlodipine",
+      "label_en": "Amlodipine"
+    },
+    {
+      "id": "penicillin",
+      "type": "drug_class",
+      "class_id": "penicillin",
+      "label_en": "Penicillins",
+      "source_ids": [
+        "amoxicillin_suitability"
+      ]
+    },
+    {
+      "id": "nsaid_hypersensitivity",
+      "type": "drug_class",
+      "class_id": "nsaid",
+      "label_en": "Confirmed NSAID hypersensitivity",
+      "source_ids": [
+        "med_ibuprofen",
+        "med_naproxen",
+        "med_aspirin"
+      ]
+    },
+    {
+      "id": "ppi_hypersensitivity",
+      "type": "review_class",
+      "class_id": "ppi",
+      "label_en": "Recorded reaction to a proton pump inhibitor",
+      "source_ids": [
+        "med_omeprazole"
+      ]
+    },
+    {
+      "id": "pollen",
+      "type": "environmental",
+      "label_en": "Pollen"
+    },
+    {
+      "id": "food_additive",
+      "type": "excipient_unknown",
+      "label_en": "Food additive or medicine excipient"
+    }
+  ],
+  "goals": [
+    "allergic_runny_nose",
+    "clinician_selected_antibiotic",
+    "clinician_selected_bp_control",
+    "clinician_selected_glucose_control",
+    "constipation",
+    "cough",
+    "diarrhoea",
+    "fatigue",
+    "fever",
+    "frequent_urination",
+    "headache",
+    "heartburn",
+    "hives",
+    "itchy_eyes",
+    "light_sensitivity",
+    "muscle_pain",
+    "nausea",
+    "period_pain",
+    "runny_nose",
+    "sneezing",
+    "sore_throat",
+    "thirst",
+    "toothache",
+    "vomiting",
+    "wheeze"
+  ],
+  "condition_flags": [
+    {
+      "id": "C001",
+      "medicine_id": "ibuprofen",
+      "condition_id": "peptic_ulcer_or_history",
+      "status": "excluded",
+      "reason": "Ulcer history: excluded from automatic selection in this model.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C002",
+      "medicine_id": "ibuprofen",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C003",
+      "medicine_id": "ibuprofen",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C004",
+      "medicine_id": "ibuprofen",
+      "condition_id": "asthma",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C005",
+      "medicine_id": "ibuprofen",
+      "condition_id": "bleeding_disorder",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C006",
+      "medicine_id": "ibuprofen",
+      "condition_id": "heart_disease",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C007",
+      "medicine_id": "naproxen",
+      "condition_id": "peptic_ulcer_or_history",
+      "status": "excluded",
+      "reason": "Ulcer history: excluded from automatic selection in this model.",
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C008",
+      "medicine_id": "naproxen",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C009",
+      "medicine_id": "naproxen",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C010",
+      "medicine_id": "naproxen",
+      "condition_id": "asthma",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C011",
+      "medicine_id": "naproxen",
+      "condition_id": "bleeding_disorder",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C012",
+      "medicine_id": "naproxen",
+      "condition_id": "heart_disease",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C013",
+      "medicine_id": "aspirin",
+      "condition_id": "peptic_ulcer_or_history",
+      "status": "excluded",
+      "reason": "Ulcer history: excluded from automatic selection in this model.",
+      "source_ids": [
+        "med_aspirin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C014",
+      "medicine_id": "aspirin",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_aspirin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C015",
+      "medicine_id": "aspirin",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_aspirin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C016",
+      "medicine_id": "aspirin",
+      "condition_id": "asthma",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_aspirin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C017",
+      "medicine_id": "aspirin",
+      "condition_id": "bleeding_disorder",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_aspirin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C018",
+      "medicine_id": "aspirin",
+      "condition_id": "heart_disease",
+      "status": "needs_review",
+      "reason": "This condition requires an individual NSAID assessment.",
+      "source_ids": [
+        "med_aspirin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C019",
+      "medicine_id": "paracetamol",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "Suitability and dosing need professional review.",
+      "source_ids": [
+        "med_paracetamol"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C020",
+      "medicine_id": "paracetamol",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "Suitability and dosing need professional review.",
+      "source_ids": [
+        "med_paracetamol"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C021",
+      "medicine_id": "paracetamol",
+      "condition_id": "alcohol_dependence",
+      "status": "needs_review",
+      "reason": "Suitability and dosing need professional review.",
+      "source_ids": [
+        "med_paracetamol"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C022",
+      "medicine_id": "cetirizine",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before cetirizine selection.",
+      "source_ids": [
+        "cetirizine_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C023",
+      "medicine_id": "cetirizine",
+      "condition_id": "epilepsy",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before cetirizine selection.",
+      "source_ids": [
+        "cetirizine_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C024",
+      "medicine_id": "cetirizine",
+      "condition_id": "urinary_retention",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before cetirizine selection.",
+      "source_ids": [
+        "cetirizine_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C025",
+      "medicine_id": "loratadine",
+      "condition_id": "severe_liver_failure",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before loratadine selection.",
+      "source_ids": [
+        "loratadine_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C026",
+      "medicine_id": "loratadine",
+      "condition_id": "epilepsy",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before loratadine selection.",
+      "source_ids": [
+        "loratadine_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C027",
+      "medicine_id": "fexofenadine",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before fexofenadine selection.",
+      "source_ids": [
+        "fexofenadine_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C028",
+      "medicine_id": "fexofenadine",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before fexofenadine selection.",
+      "source_ids": [
+        "fexofenadine_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C029",
+      "medicine_id": "fexofenadine",
+      "condition_id": "heart_disease",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before fexofenadine selection.",
+      "source_ids": [
+        "fexofenadine_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C030",
+      "medicine_id": "omeprazole",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before omeprazole selection.",
+      "source_ids": [
+        "med_omeprazole"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C031",
+      "medicine_id": "omeprazole",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before omeprazole selection.",
+      "source_ids": [
+        "med_omeprazole"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C032",
+      "medicine_id": "omeprazole",
+      "condition_id": "osteoporosis",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before omeprazole selection.",
+      "source_ids": [
+        "med_omeprazole"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C033",
+      "medicine_id": "pantoprazole",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before pantoprazole selection.",
+      "source_ids": [
+        "pantoprazole_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C034",
+      "medicine_id": "pantoprazole",
+      "condition_id": "low_b12",
+      "status": "needs_review",
+      "reason": "Patient factor requires review before pantoprazole selection.",
+      "source_ids": [
+        "pantoprazole_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C035",
+      "medicine_id": "loperamide",
+      "condition_id": "antibiotic_associated_severe_diarrhoea",
+      "status": "excluded",
+      "reason": "This bowel history excludes automatic loperamide selection.",
+      "source_ids": [
+        "loperamide_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C036",
+      "medicine_id": "loperamide",
+      "condition_id": "active_ulcerative_colitis",
+      "status": "excluded",
+      "reason": "This bowel history excludes automatic loperamide selection.",
+      "source_ids": [
+        "loperamide_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C037",
+      "medicine_id": "loperamide",
+      "condition_id": "bowel_obstruction",
+      "status": "excluded",
+      "reason": "This bowel history excludes automatic loperamide selection.",
+      "source_ids": [
+        "loperamide_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C038",
+      "medicine_id": "loperamide",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "This history requires assessment before loperamide use.",
+      "source_ids": [
+        "loperamide_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C039",
+      "medicine_id": "loperamide",
+      "condition_id": "diarrhoea_over_48h",
+      "status": "needs_review",
+      "reason": "This history requires assessment before loperamide use.",
+      "source_ids": [
+        "loperamide_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C040",
+      "medicine_id": "macrogol",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "Bowel condition or product electrolyte content needs review.",
+      "source_ids": [
+        "med_macrogol"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C041",
+      "medicine_id": "macrogol",
+      "condition_id": "heart_disease",
+      "status": "needs_review",
+      "reason": "Bowel condition or product electrolyte content needs review.",
+      "source_ids": [
+        "med_macrogol"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C042",
+      "medicine_id": "macrogol",
+      "condition_id": "crohns_disease",
+      "status": "needs_review",
+      "reason": "Bowel condition or product electrolyte content needs review.",
+      "source_ids": [
+        "med_macrogol"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C043",
+      "medicine_id": "macrogol",
+      "condition_id": "sodium_restriction",
+      "status": "needs_review",
+      "reason": "Bowel condition or product electrolyte content needs review.",
+      "source_ids": [
+        "med_macrogol"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C044",
+      "medicine_id": "macrogol",
+      "condition_id": "potassium_restriction",
+      "status": "needs_review",
+      "reason": "Bowel condition or product electrolyte content needs review.",
+      "source_ids": [
+        "med_macrogol"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C045",
+      "medicine_id": "lactulose",
+      "condition_id": "galactosaemia",
+      "status": "excluded",
+      "reason": "Excluded from automatic laxative selection under this condition.",
+      "source_ids": [
+        "med_lactulose"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C046",
+      "medicine_id": "lactulose",
+      "condition_id": "bowel_obstruction",
+      "status": "excluded",
+      "reason": "Excluded from automatic laxative selection under this condition.",
+      "source_ids": [
+        "med_lactulose"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C047",
+      "medicine_id": "lactulose",
+      "condition_id": "crohns_disease",
+      "status": "needs_review",
+      "reason": "Bowel condition or formulation sugar content needs review.",
+      "source_ids": [
+        "med_lactulose"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C048",
+      "medicine_id": "lactulose",
+      "condition_id": "lactose_intolerance",
+      "status": "needs_review",
+      "reason": "Bowel condition or formulation sugar content needs review.",
+      "source_ids": [
+        "med_lactulose"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C049",
+      "medicine_id": "senna",
+      "condition_id": "bowel_obstruction",
+      "status": "excluded",
+      "reason": "Bowel obstruction excludes automatic laxative selection.",
+      "source_ids": [
+        "med_senna"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C050",
+      "medicine_id": "senna",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "This condition requires review before senna selection.",
+      "source_ids": [
+        "med_senna"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C051",
+      "medicine_id": "senna",
+      "condition_id": "heart_disease",
+      "status": "needs_review",
+      "reason": "This condition requires review before senna selection.",
+      "source_ids": [
+        "med_senna"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C052",
+      "medicine_id": "senna",
+      "condition_id": "crohns_disease",
+      "status": "needs_review",
+      "reason": "This condition requires review before senna selection.",
+      "source_ids": [
+        "med_senna"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C053",
+      "medicine_id": "bisacodyl",
+      "condition_id": "bowel_obstruction",
+      "status": "excluded",
+      "reason": "Bowel obstruction excludes automatic laxative selection.",
+      "source_ids": [
+        "bisacodyl_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C054",
+      "medicine_id": "bisacodyl",
+      "condition_id": "dehydration",
+      "status": "needs_review",
+      "reason": "This condition requires review before bisacodyl selection.",
+      "source_ids": [
+        "bisacodyl_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C055",
+      "medicine_id": "bisacodyl",
+      "condition_id": "crohns_disease",
+      "status": "needs_review",
+      "reason": "This condition requires review before bisacodyl selection.",
+      "source_ids": [
+        "bisacodyl_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C056",
+      "medicine_id": "bisacodyl",
+      "condition_id": "active_ulcerative_colitis",
+      "status": "needs_review",
+      "reason": "This condition requires review before bisacodyl selection.",
+      "source_ids": [
+        "bisacodyl_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C057",
+      "medicine_id": "amoxicillin",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before amoxicillin selection.",
+      "source_ids": [
+        "amoxicillin_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C058",
+      "medicine_id": "amoxicillin",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before amoxicillin selection.",
+      "source_ids": [
+        "amoxicillin_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C059",
+      "medicine_id": "amoxicillin",
+      "condition_id": "glandular_fever",
+      "status": "needs_review",
+      "reason": "This history requires review before amoxicillin selection.",
+      "source_ids": [
+        "amoxicillin_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C060",
+      "medicine_id": "doxycycline",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before doxycycline selection.",
+      "source_ids": [
+        "med_doxycycline"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C061",
+      "medicine_id": "doxycycline",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before doxycycline selection.",
+      "source_ids": [
+        "med_doxycycline"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C062",
+      "medicine_id": "doxycycline",
+      "condition_id": "lupus",
+      "status": "needs_review",
+      "reason": "This history requires review before doxycycline selection.",
+      "source_ids": [
+        "med_doxycycline"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C063",
+      "medicine_id": "doxycycline",
+      "condition_id": "myasthenia_gravis",
+      "status": "needs_review",
+      "reason": "This history requires review before doxycycline selection.",
+      "source_ids": [
+        "med_doxycycline"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C064",
+      "medicine_id": "doxycycline",
+      "condition_id": "alcohol_dependence",
+      "status": "needs_review",
+      "reason": "This history requires review before doxycycline selection.",
+      "source_ids": [
+        "med_doxycycline"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C065",
+      "medicine_id": "clarithromycin",
+      "condition_id": "arrhythmia",
+      "status": "needs_review",
+      "reason": "This history requires review before clarithromycin selection.",
+      "source_ids": [
+        "clarithromycin_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C066",
+      "medicine_id": "clarithromycin",
+      "condition_id": "low_potassium",
+      "status": "needs_review",
+      "reason": "This history requires review before clarithromycin selection.",
+      "source_ids": [
+        "clarithromycin_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C067",
+      "medicine_id": "clarithromycin",
+      "condition_id": "low_magnesium",
+      "status": "needs_review",
+      "reason": "This history requires review before clarithromycin selection.",
+      "source_ids": [
+        "clarithromycin_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C068",
+      "medicine_id": "clarithromycin",
+      "condition_id": "myasthenia_gravis",
+      "status": "needs_review",
+      "reason": "This history requires review before clarithromycin selection.",
+      "source_ids": [
+        "clarithromycin_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C069",
+      "medicine_id": "clarithromycin",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before clarithromycin selection.",
+      "source_ids": [
+        "clarithromycin_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C070",
+      "medicine_id": "clarithromycin",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before clarithromycin selection.",
+      "source_ids": [
+        "clarithromycin_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C071",
+      "medicine_id": "salbutamol",
+      "condition_id": "heart_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before salbutamol selection.",
+      "source_ids": [
+        "salbutamol_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C072",
+      "medicine_id": "salbutamol",
+      "condition_id": "hyperthyroidism",
+      "status": "needs_review",
+      "reason": "This history requires review before salbutamol selection.",
+      "source_ids": [
+        "salbutamol_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C073",
+      "medicine_id": "salbutamol",
+      "condition_id": "low_potassium",
+      "status": "needs_review",
+      "reason": "This history requires review before salbutamol selection.",
+      "source_ids": [
+        "salbutamol_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C074",
+      "medicine_id": "salbutamol",
+      "condition_id": "type_2_diabetes",
+      "status": "needs_review",
+      "reason": "This history requires review before salbutamol selection.",
+      "source_ids": [
+        "salbutamol_suitability"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C075",
+      "medicine_id": "metformin",
+      "condition_id": "kidney_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before metformin selection.",
+      "source_ids": [
+        "med_metformin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C076",
+      "medicine_id": "metformin",
+      "condition_id": "liver_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before metformin selection.",
+      "source_ids": [
+        "med_metformin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C077",
+      "medicine_id": "metformin",
+      "condition_id": "heart_failure",
+      "status": "needs_review",
+      "reason": "This history requires review before metformin selection.",
+      "source_ids": [
+        "med_metformin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C078",
+      "medicine_id": "metformin",
+      "condition_id": "severe_infection",
+      "status": "needs_review",
+      "reason": "This history requires review before metformin selection.",
+      "source_ids": [
+        "med_metformin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C079",
+      "medicine_id": "metformin",
+      "condition_id": "alcohol_dependence",
+      "status": "needs_review",
+      "reason": "This history requires review before metformin selection.",
+      "source_ids": [
+        "med_metformin"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C080",
+      "medicine_id": "amlodipine",
+      "condition_id": "low_blood_pressure",
+      "status": "needs_review",
+      "reason": "This history requires review before amlodipine selection.",
+      "source_ids": [
+        "med_amlodipine"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C081",
+      "medicine_id": "amlodipine",
+      "condition_id": "heart_failure",
+      "status": "needs_review",
+      "reason": "This history requires review before amlodipine selection.",
+      "source_ids": [
+        "med_amlodipine"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C082",
+      "medicine_id": "amlodipine",
+      "condition_id": "recent_heart_attack",
+      "status": "needs_review",
+      "reason": "This history requires review before amlodipine selection.",
+      "source_ids": [
+        "med_amlodipine"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    },
+    {
+      "id": "C083",
+      "medicine_id": "amlodipine",
+      "condition_id": "heart_valve_disease",
+      "status": "needs_review",
+      "reason": "This history requires review before amlodipine selection.",
+      "source_ids": [
+        "med_amlodipine"
+      ],
+      "interpretation": "Conservative teaching decision; source wording and clinical context may differ."
+    }
+  ],
+  "interactions": [
+    {
+      "id": "I001",
+      "medicine_a": "ibuprofen",
+      "medicine_b": "naproxen",
+      "status": "excluded",
+      "reason": "Concurrent NSAIDs are excluded from automatic selection.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I002",
+      "medicine_a": "ibuprofen",
+      "medicine_b": "aspirin",
+      "status": "excluded",
+      "reason": "Concurrent NSAIDs are excluded from automatic selection.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I003",
+      "medicine_a": "naproxen",
+      "medicine_b": "aspirin",
+      "status": "excluded",
+      "reason": "Concurrent NSAIDs are excluded from automatic selection.",
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I004",
+      "medicine_a": "cetirizine",
+      "medicine_b": "loratadine",
+      "status": "needs_review",
+      "reason": "Two antihistamines require a clinician's recommendation.",
+      "source_ids": [
+        "cetirizine_combinations"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I005",
+      "medicine_a": "cetirizine",
+      "medicine_b": "fexofenadine",
+      "status": "needs_review",
+      "reason": "Two antihistamines require a clinician's recommendation.",
+      "source_ids": [
+        "cetirizine_combinations"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I006",
+      "medicine_a": "loratadine",
+      "medicine_b": "fexofenadine",
+      "status": "needs_review",
+      "reason": "Two antihistamines require a clinician's recommendation.",
+      "source_ids": [
+        "cetirizine_combinations"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I007",
+      "medicine_a": "omeprazole",
+      "medicine_b": "pantoprazole",
+      "status": "needs_review",
+      "reason": "Overlapping acid-suppression therapy requires prescription review.",
+      "source_ids": [
+        "med_omeprazole"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I008",
+      "medicine_a": "ibuprofen",
+      "medicine_b": "metformin",
+      "status": "needs_review",
+      "reason": "NSAID use with metformin needs professional review.",
+      "source_ids": [
+        "med_metformin"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I009",
+      "medicine_a": "ibuprofen",
+      "medicine_b": "amlodipine",
+      "status": "needs_review",
+      "reason": "NSAID use with blood-pressure treatment needs professional review.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I010",
+      "medicine_a": "ibuprofen",
+      "medicine_b": "warfarin",
+      "status": "needs_review",
+      "reason": "Combination with warfarin needs professional review; no automatic dosing decision.",
+      "source_ids": [
+        "med_ibuprofen"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I011",
+      "medicine_a": "naproxen",
+      "medicine_b": "warfarin",
+      "status": "needs_review",
+      "reason": "Combination with warfarin needs professional review; no automatic dosing decision.",
+      "source_ids": [
+        "med_naproxen"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I012",
+      "medicine_a": "paracetamol",
+      "medicine_b": "warfarin",
+      "status": "needs_review",
+      "reason": "Combination with warfarin needs professional review; no automatic dosing decision.",
+      "source_ids": [
+        "med_paracetamol"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I013",
+      "medicine_a": "doxycycline",
+      "medicine_b": "warfarin",
+      "status": "needs_review",
+      "reason": "Combination with warfarin needs professional review; no automatic dosing decision.",
+      "source_ids": [
+        "med_doxycycline"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I014",
+      "medicine_a": "clarithromycin",
+      "medicine_b": "warfarin",
+      "status": "needs_review",
+      "reason": "Combination with warfarin needs professional review; no automatic dosing decision.",
+      "source_ids": [
+        "clarithromycin_interactions"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I015",
+      "medicine_a": "omeprazole",
+      "medicine_b": "warfarin",
+      "status": "needs_review",
+      "reason": "Combination with warfarin needs professional review; no automatic dosing decision.",
+      "source_ids": [
+        "med_omeprazole"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I016",
+      "medicine_a": "omeprazole",
+      "medicine_b": "clopidogrel",
+      "status": "needs_review",
+      "reason": "This listed interaction requires prescription review.",
+      "source_ids": [
+        "med_omeprazole"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I017",
+      "medicine_a": "clarithromycin",
+      "medicine_b": "simvastatin",
+      "status": "needs_review",
+      "reason": "This listed interaction requires prescription review.",
+      "source_ids": [
+        "clarithromycin_interactions"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I018",
+      "medicine_a": "clarithromycin",
+      "medicine_b": "atorvastatin",
+      "status": "needs_review",
+      "reason": "This listed interaction requires prescription review.",
+      "source_ids": [
+        "clarithromycin_interactions"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I019",
+      "medicine_a": "clarithromycin",
+      "medicine_b": "colchicine",
+      "status": "needs_review",
+      "reason": "This listed interaction requires prescription review.",
+      "source_ids": [
+        "clarithromycin_interactions"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I020",
+      "medicine_a": "clarithromycin",
+      "medicine_b": "digoxin",
+      "status": "needs_review",
+      "reason": "This listed interaction requires prescription review.",
+      "source_ids": [
+        "clarithromycin_interactions"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I021",
+      "medicine_a": "clarithromycin",
+      "medicine_b": "domperidone",
+      "status": "needs_review",
+      "reason": "This listed interaction requires prescription review.",
+      "source_ids": [
+        "clarithromycin_interactions"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I022",
+      "medicine_a": "paracetamol",
+      "medicine_b": "ibuprofen",
+      "status": "compatible_within_scope",
+      "reason": "Source allows co-use; individual checks and product instructions still apply.",
+      "source_ids": [
+        "med_paracetamol"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I023",
+      "medicine_a": "paracetamol",
+      "medicine_b": "cetirizine",
+      "status": "compatible_within_scope",
+      "reason": "Source allows co-use; individual checks and product instructions still apply.",
+      "source_ids": [
+        "cetirizine_combinations"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "I024",
+      "medicine_a": "ibuprofen",
+      "medicine_b": "cetirizine",
+      "status": "compatible_within_scope",
+      "reason": "Source allows co-use; individual checks and product instructions still apply.",
+      "source_ids": [
+        "cetirizine_combinations"
+      ],
+      "symmetric": true
+    }
+  ],
+  "emergency_rules": [
+    {
+      "id": "E01",
+      "any_symptom": [
+        "sudden_throat_tongue_swelling"
+      ],
+      "source_ids": [
+        "em_anaphylaxis"
+      ],
+      "reason": "Sudden throat/tongue swelling is an emergency red flag."
+    },
+    {
+      "id": "E02",
+      "any_symptom": [
+        "severe_breathlessness"
+      ],
+      "source_ids": [
+        "em_breathing"
+      ],
+      "reason": "Severe difficulty breathing is an emergency red flag."
+    },
+    {
+      "id": "E03",
+      "any_symptom": [
+        "sudden_persistent_chest_pain"
+      ],
+      "source_ids": [
+        "em_chest"
+      ],
+      "reason": "Sudden persistent chest pain is an emergency red flag."
+    },
+    {
+      "id": "E04",
+      "any_symptom": [
+        "sudden_face_droop",
+        "sudden_arm_weakness",
+        "sudden_speech_problem"
+      ],
+      "source_ids": [
+        "em_stroke"
+      ],
+      "reason": "A sudden FAST-type neurological sign requires emergency assessment."
+    }
+  ],
+  "sources": [
+    {
+      "id": "med_paracetamol",
+      "title": "Medicine information: paracetamol",
+      "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_ibuprofen",
+      "title": "Medicine information: ibuprofen",
+      "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_naproxen",
+      "title": "Medicine information: naproxen",
+      "url": "https://www.nhs.uk/medicines/naproxen/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_aspirin",
+      "title": "Medicine information: aspirin",
+      "url": "https://www.nhs.uk/medicines/aspirin/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_cetirizine",
+      "title": "Medicine information: cetirizine",
+      "url": "https://www.nhs.uk/medicines/cetirizine/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_loratadine",
+      "title": "Medicine information: loratadine",
+      "url": "https://www.nhs.uk/medicines/loratadine/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_fexofenadine",
+      "title": "Medicine information: fexofenadine",
+      "url": "https://www.nhs.uk/medicines/fexofenadine/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_omeprazole",
+      "title": "Medicine information: omeprazole",
+      "url": "https://www.nhs.uk/medicines/omeprazole/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_pantoprazole",
+      "title": "Medicine information: pantoprazole",
+      "url": "https://www.nhs.uk/medicines/pantoprazole/about-pantoprazole/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_loperamide",
+      "title": "Medicine information: loperamide",
+      "url": "https://www.nhs.uk/medicines/loperamide/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_macrogol",
+      "title": "Medicine information: macrogol",
+      "url": "https://www.nhs.uk/medicines/macrogol/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_lactulose",
+      "title": "Medicine information: lactulose",
+      "url": "https://www.nhs.uk/medicines/lactulose/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_senna",
+      "title": "Medicine information: senna",
+      "url": "https://www.nhs.uk/medicines/senna/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_bisacodyl",
+      "title": "Medicine information: bisacodyl",
+      "url": "https://www.nhs.uk/medicines/bisacodyl/about-bisacodyl/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_amoxicillin",
+      "title": "Medicine information: amoxicillin",
+      "url": "https://www.nhs.uk/medicines/amoxicillin/about-amoxicillin/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_doxycycline",
+      "title": "Medicine information: doxycycline",
+      "url": "https://www.nhs.uk/medicines/doxycycline/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_clarithromycin",
+      "title": "Medicine information: clarithromycin",
+      "url": "https://www.nhs.uk/medicines/clarithromycin/about-clarithromycin/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_salbutamol",
+      "title": "Medicine information: salbutamol",
+      "url": "https://www.nhs.uk/medicines/salbutamol-inhaler/about-salbutamol-inhalers/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_metformin",
+      "title": "Medicine information: metformin",
+      "url": "https://www.nhs.uk/medicines/metformin/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "med_amlodipine",
+      "title": "Medicine information: amlodipine",
+      "url": "https://www.nhs.uk/medicines/amlodipine/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "amoxicillin_suitability",
+      "title": "Amoxicillin suitability",
+      "url": "https://www.nhs.uk/medicines/amoxicillin/who-can-and-cannot-take-amoxicillin/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "cetirizine_suitability",
+      "title": "Cetirizine suitability",
+      "url": "https://www.nhs.uk/medicines/cetirizine/who-can-and-cannot-take-cetirizine/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "loratadine_suitability",
+      "title": "Loratadine suitability",
+      "url": "https://www.nhs.uk/medicines/loratadine/who-can-and-cannot-take-loratadine/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "fexofenadine_suitability",
+      "title": "Fexofenadine suitability",
+      "url": "https://www.nhs.uk/medicines/fexofenadine/who-can-and-cannot-take-fexofenadine/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "loperamide_suitability",
+      "title": "Loperamide suitability",
+      "url": "https://www.nhs.uk/medicines/loperamide/who-can-and-cannot-take-loperamide/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "bisacodyl_suitability",
+      "title": "Bisacodyl suitability",
+      "url": "https://www.nhs.uk/medicines/bisacodyl/who-can-and-cannot-take-bisacodyl/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "pantoprazole_suitability",
+      "title": "Pantoprazole suitability",
+      "url": "https://www.nhs.uk/medicines/pantoprazole/who-can-and-cannot-take-pantoprazole/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "clarithromycin_suitability",
+      "title": "Clarithromycin suitability",
+      "url": "https://www.nhs.uk/medicines/clarithromycin/who-can-and-cannot-take-clarithromycin/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "clarithromycin_interactions",
+      "title": "Clarithromycin interactions",
+      "url": "https://www.nhs.uk/medicines/clarithromycin/taking-clarithromycin-with-other-medicines-and-herbal-supplements/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "salbutamol_suitability",
+      "title": "Salbutamol suitability",
+      "url": "https://www.nhs.uk/medicines/salbutamol-inhaler/who-can-and-cannot-use-salbutamol-inhalers/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "cetirizine_combinations",
+      "title": "Cetirizine combinations",
+      "url": "https://www.nhs.uk/medicines/cetirizine/common-questions-about-cetirizine/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "antibiotics",
+      "title": "Antibiotics",
+      "url": "https://www.nhs.uk/medicines/antibiotics/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_common_cold",
+      "title": "Common cold",
+      "url": "https://www.nhs.uk/conditions/common-cold/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_influenza",
+      "title": "Influenza (flu)",
+      "url": "https://www.nhs.uk/conditions/flu/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_allergic_rhinitis",
+      "title": "Allergic rhinitis",
+      "url": "https://www.nhs.uk/conditions/hay-fever/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_urticaria",
+      "title": "Urticaria (hives)",
+      "url": "https://www.nhs.uk/conditions/hives/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_gord",
+      "title": "Gastro-oesophageal reflux disease (GORD)",
+      "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_constipation",
+      "title": "Constipation",
+      "url": "https://www.nhs.uk/conditions/constipation/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_acute_diarrhoea",
+      "title": "Acute diarrhoea",
+      "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_migraine",
+      "title": "Migraine",
+      "url": "https://www.nhs.uk/conditions/migraine/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_asthma",
+      "title": "Asthma",
+      "url": "https://www.nhs.uk/conditions/asthma/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_type_2_diabetes",
+      "title": "Type 2 diabetes",
+      "url": "https://www.nhs.uk/conditions/type-2-diabetes/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_hypertension",
+      "title": "Hypertension",
+      "url": "https://www.nhs.uk/conditions/high-blood-pressure/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "condition_dental_abscess",
+      "title": "Dental abscess",
+      "url": "https://www.nhs.uk/conditions/dental-abscess/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "em_anaphylaxis",
+      "title": "em anaphylaxis",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "em_chest",
+      "title": "em chest",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "em_breathing",
+      "title": "em breathing",
+      "url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    },
+    {
+      "id": "em_stroke",
+      "title": "em stroke",
+      "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+      "accessed_on": "2026-11-23",
+      "publisher": "NHS",
+      "language": "en"
+    }
+  ]
+}

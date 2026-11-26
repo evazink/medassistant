@@ -1,0 +1,26 @@
+﻿id,type,ingredient_id,label_en,class_id,source_ids
+paracetamol,active_ingredient,paracetamol,Paracetamol,,
+ibuprofen,active_ingredient,ibuprofen,Ibuprofen,,
+naproxen,active_ingredient,naproxen,Naproxen,,
+aspirin,active_ingredient,aspirin,Aspirin (acetylsalicylic acid),,
+cetirizine,active_ingredient,cetirizine,Cetirizine,,
+loratadine,active_ingredient,loratadine,Loratadine,,
+fexofenadine,active_ingredient,fexofenadine,Fexofenadine,,
+omeprazole,active_ingredient,omeprazole,Omeprazole,,
+pantoprazole,active_ingredient,pantoprazole,Pantoprazole,,
+loperamide,active_ingredient,loperamide,Loperamide,,
+macrogol,active_ingredient,macrogol,Macrogol,,
+lactulose,active_ingredient,lactulose,Lactulose,,
+senna,active_ingredient,senna,Senna,,
+bisacodyl,active_ingredient,bisacodyl,Bisacodyl,,
+amoxicillin,active_ingredient,amoxicillin,Amoxicillin,,
+doxycycline,active_ingredient,doxycycline,Doxycycline,,
+clarithromycin,active_ingredient,clarithromycin,Clarithromycin,,
+salbutamol,active_ingredient,salbutamol,Salbutamol,,
+metformin,active_ingredient,metformin,Metformin,,
+amlodipine,active_ingredient,amlodipine,Amlodipine,,
+penicillin,drug_class,,Penicillins,penicillin,amoxicillin_suitability
+nsaid_hypersensitivity,drug_class,,Confirmed NSAID hypersensitivity,nsaid,med_ibuprofen; med_naproxen; med_aspirin
+ppi_hypersensitivity,review_class,,Recorded reaction to a proton pump inhibitor,ppi,med_omeprazole
+pollen,environmental,,Pollen,,
+food_additive,excipient_unknown,,Food additive or medicine excipient,,

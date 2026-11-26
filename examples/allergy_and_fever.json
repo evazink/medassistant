@@ -1,0 +1,17 @@
+{
+  "age": 30,
+  "symptoms": [
+    "fever",
+    "sneezing"
+  ],
+  "allergies": [],
+  "conditions": [
+    "allergic_rhinitis"
+  ],
+  "current_medicines": [],
+  "pregnant": false,
+  "breastfeeding": false,
+  "trying_to_conceive": false,
+  "red_flags_reviewed": true,
+  "clinician_approved_medicines": []
+}

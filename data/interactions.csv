@@ -1,0 +1,25 @@
+﻿id,medicine_a,medicine_b,status,reason,source_ids,symmetric
+I001,ibuprofen,naproxen,excluded,Concurrent NSAIDs are excluded from automatic selection.,med_ibuprofen,True
+I002,ibuprofen,aspirin,excluded,Concurrent NSAIDs are excluded from automatic selection.,med_ibuprofen,True
+I003,naproxen,aspirin,excluded,Concurrent NSAIDs are excluded from automatic selection.,med_naproxen,True
+I004,cetirizine,loratadine,needs_review,Two antihistamines require a clinician's recommendation.,cetirizine_combinations,True
+I005,cetirizine,fexofenadine,needs_review,Two antihistamines require a clinician's recommendation.,cetirizine_combinations,True
+I006,loratadine,fexofenadine,needs_review,Two antihistamines require a clinician's recommendation.,cetirizine_combinations,True
+I007,omeprazole,pantoprazole,needs_review,Overlapping acid-suppression therapy requires prescription review.,med_omeprazole,True
+I008,ibuprofen,metformin,needs_review,NSAID use with metformin needs professional review.,med_metformin,True
+I009,ibuprofen,amlodipine,needs_review,NSAID use with blood-pressure treatment needs professional review.,med_ibuprofen,True
+I010,ibuprofen,warfarin,needs_review,Combination with warfarin needs professional review; no automatic dosing decision.,med_ibuprofen,True
+I011,naproxen,warfarin,needs_review,Combination with warfarin needs professional review; no automatic dosing decision.,med_naproxen,True
+I012,paracetamol,warfarin,needs_review,Combination with warfarin needs professional review; no automatic dosing decision.,med_paracetamol,True
+I013,doxycycline,warfarin,needs_review,Combination with warfarin needs professional review; no automatic dosing decision.,med_doxycycline,True
+I014,clarithromycin,warfarin,needs_review,Combination with warfarin needs professional review; no automatic dosing decision.,clarithromycin_interactions,True
+I015,omeprazole,warfarin,needs_review,Combination with warfarin needs professional review; no automatic dosing decision.,med_omeprazole,True
+I016,omeprazole,clopidogrel,needs_review,This listed interaction requires prescription review.,med_omeprazole,True
+I017,clarithromycin,simvastatin,needs_review,This listed interaction requires prescription review.,clarithromycin_interactions,True
+I018,clarithromycin,atorvastatin,needs_review,This listed interaction requires prescription review.,clarithromycin_interactions,True
+I019,clarithromycin,colchicine,needs_review,This listed interaction requires prescription review.,clarithromycin_interactions,True
+I020,clarithromycin,digoxin,needs_review,This listed interaction requires prescription review.,clarithromycin_interactions,True
+I021,clarithromycin,domperidone,needs_review,This listed interaction requires prescription review.,clarithromycin_interactions,True
+I022,paracetamol,ibuprofen,compatible_within_scope,Source allows co-use; individual checks and product instructions still apply.,med_paracetamol,True
+I023,paracetamol,cetirizine,compatible_within_scope,Source allows co-use; individual checks and product instructions still apply.,cetirizine_combinations,True
+I024,ibuprofen,cetirizine,compatible_within_scope,Source allows co-use; individual checks and product instructions still apply.,cetirizine_combinations,True

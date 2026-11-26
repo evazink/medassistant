@@ -1,0 +1,95 @@
+{
+  "status": "found_within_model",
+  "plan": [
+    "cetirizine",
+    "paracetamol"
+  ],
+  "objective": 8,
+  "expanded": 7,
+  "trace": [
+    {
+      "state": [],
+      "cost": 0,
+      "covered": []
+    },
+    {
+      "state": [
+        "paracetamol"
+      ],
+      "cost": 3,
+      "covered": [
+        "fever",
+        "headache",
+        "sore_throat",
+        "toothache"
+      ]
+    },
+    {
+      "state": [
+        "cetirizine"
+      ],
+      "cost": 5,
+      "covered": [
+        "allergic_runny_nose",
+        "hives",
+        "itchy_eyes",
+        "sneezing"
+      ]
+    },
+    {
+      "state": [
+        "loratadine"
+      ],
+      "cost": 5,
+      "covered": [
+        "allergic_runny_nose",
+        "hives",
+        "itchy_eyes",
+        "sneezing"
+      ]
+    },
+    {
+      "state": [
+        "fexofenadine"
+      ],
+      "cost": 6,
+      "covered": [
+        "allergic_runny_nose",
+        "hives",
+        "itchy_eyes",
+        "sneezing"
+      ]
+    },
+    {
+      "state": [
+        "ibuprofen"
+      ],
+      "cost": 6,
+      "covered": [
+        "fever",
+        "headache",
+        "muscle_pain",
+        "period_pain",
+        "toothache"
+      ]
+    },
+    {
+      "state": [
+        "cetirizine",
+        "paracetamol"
+      ],
+      "cost": 8,
+      "covered": [
+        "allergic_runny_nose",
+        "fever",
+        "headache",
+        "hives",
+        "itchy_eyes",
+        "sneezing",
+        "sore_throat",
+        "toothache"
+      ]
+    }
+  ],
+  "notice": "Optimum under invented teaching costs, not clinical optimality."
+}
