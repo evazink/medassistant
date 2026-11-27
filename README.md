@@ -1,4 +1,4 @@
-# Med assistant using symbolic AI
+# Medical assistant powered by symbolic AI
 
 ## Team
 
@@ -8,6 +8,8 @@
 | Wissal Ramdani ([@wissal3001](https://github.com/wissal3001)) | Part 2 | `ucs_search.py`, `app.py`, `tests/test_part2.py`, integration and GitHub repository |
 
 This prototype is an assistant that helps patient to pick medicine treatment for the disease based on his/her symptoms and allergies. Real generic names are paired with selected source-linked facts. Clinical validation, doses, treatment duration, complete product ingredients, and exhaustive clinical interaction assessment are outside this prototype. A clinical professional must review any real prescription. An `allowed` entry means `eligible_within_model`.
+
+MedLogic combines a semantic-network knowledge representation with Horn-style production rules and forward chaining. The interface uses Uniform-Cost Search to find a valid combination that covers the required goals at the lowest simulated cost. Breadth-First Search is implemented as a baseline that minimizes the number of medicines.
 
 The program reports on proposed additional medicines. A removal from the candidate
 list is not an instruction to discontinue an existing prescribed medicine.
