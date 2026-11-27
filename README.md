@@ -7,8 +7,6 @@
 | Eva Zinkovskaia ([@evazink](https://github.com/evazink)) | Part 1 | Knowledge base (`data/`), rule engine with forward chaining (`rules_engine.py`, `data/rules.json`), data generation scripts, example patients, `tests/test_part1.py`, `ucs_reference.py` |
 | Wissal Ramdani ([@wissal3001](https://github.com/wissal3001)) | Part 2 | `ucs_search.py`, `app.py`, `tests/test_part2.py`, integration and GitHub repository |
 
-Part 1 was developed by Eva and shared before this repository was created, then committed by Wissal together with Part 2.
-
 This prototype is an assistant that helps patient to pick medicine treatment for the disease based on his/her symptoms and allergies. Real generic names are paired with selected source-linked facts. Clinical validation, doses, treatment duration, complete product ingredients, and exhaustive clinical interaction assessment are outside this prototype. A clinical professional must review any real prescription. An `allowed` entry means `eligible_within_model`.
 
 The program reports on proposed additional medicines. A removal from the candidate
