@@ -20,7 +20,7 @@ list is not an instruction to discontinue an existing prescribed medicine.
 - `data/conditions.csv`, `data/condition_flags.csv`, `data/interactions.csv`, and `data/allergies.csv` are additional readable exports.
 - `data/rules.json` holds eight explicit Horn-style production rules.
 - `rules_engine.py` evaluates the rules to a fixed point and returns first-proof explanations.
-- `ucs_reference.py` is an optional, functioning integration reference for Person 2.
+- `ucs_reference.py` is an optional, functioning integration reference.
 - `examples/` contains input JSON patients, expected summaries and one complete response.
 - `tests/test_part1.py` checks decision boundaries, data integrity and UCS optimality on a small case.
 - `SOURCES.md` lists the consulted medicine/condition sources and available external databases.
