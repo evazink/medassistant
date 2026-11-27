@@ -4,7 +4,7 @@
 
 | Member | Part | Contributions |
 |---|---|---|
-| Eva ([@evazink](https://github.com/evazink)) | Part 1 | Knowledge base (`data/`), rule engine with forward chaining (`rules_engine.py`, `data/rules.json`), data generation scripts, example patients, `tests/test_part1.py`, `ucs_reference.py` |
+| Eva Zinkovskaia ([@evazink](https://github.com/evazink)) | Part 1 | Knowledge base (`data/`), rule engine with forward chaining (`rules_engine.py`, `data/rules.json`), data generation scripts, example patients, `tests/test_part1.py`, `ucs_reference.py` |
 | Wissal Ramdani ([@wissal3001](https://github.com/wissal3001)) | Part 2 | `ucs_search.py`, `app.py`, `tests/test_part2.py`, integration and GitHub repository |
 
 Part 1 was developed by Eva and shared before this repository was created, then committed by Wissal together with Part 2.
